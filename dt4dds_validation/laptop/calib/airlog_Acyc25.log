@@ -1,0 +1,12 @@
+Acyc25 paper_const pi,pd,ps 0.0 0.00087 0.00275 ll -3.004 AIR1 1.9634 +- 0.0006 thmG 1.9612 UB1 1.9666 t 2
+Acyc25 geom_pos_full pi,pd,ps 0.0 0.00086 0.00274 ll -2.833 AIR1 1.9657 +- 0.0005 thmG 1.9637 UB1 1.9689 t 11
+Acyc25 k 1 AIR 1.9611 +- 0.0033 cons rates 0.0 0.00083 0.00291 exact 0.709 t 12
+Acyc25 k 2 AIR 1.9626 +- 0.0028 cons rates 0.0 0.00054 0.00269 exact 0.721 t 14
+Acyc25 k 3 AIR 1.9926 +- 0.0018 cons rates 0.0 7e-05 0.00036 exact 0.969 t 15
+Acyc25 k 4 AIR 1.989 +- 0.0022 cons rates 0.0 0.00019 0.00027 exact 0.959 t 16
+Acyc25 k 5 AIR 1.9966 +- 0.0011 cons rates 0.0 0.0 0.0001 exact 0.988 t 18
+Acyc25 k 6 AIR 1.9984 +- 0.0008 cons rates 0.0 0.0 8e-05 exact 0.994 t 19
+Acyc25 k 8 AIR 1.9996 +- 0.0004 cons rates 0.0 0.0 3e-05 exact 0.999 t 21
+Acyc25 k 10 AIR 2.0 +- 0.0 cons rates 0.0 0.0 0.0 exact 1.0 t 22
+Acyc25 k 12 AIR 2.0 +- 0.0 cons rates 0.0 0.0 0.0 exact 1.0 t 24
+DONE Acyc25 24

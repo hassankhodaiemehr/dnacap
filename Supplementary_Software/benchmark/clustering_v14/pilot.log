@@ -1,0 +1,14 @@
+{"name": "song_0d", "method": "tbma", "cov": 4.25, "seed": 101, "set": 1, "sec": 4.1, "dedup": true, "clustered": true, "purity": 1.0, "recall": 0.9928, "contam": 0.0, "clusters": 1474, "ok": true}
+{"name": "song_0d", "method": "turbo", "cov": 4.0, "seed": 101, "set": 1, "sec": 4.5, "dedup": true, "clustered": true, "purity": 1.0, "recall": 0.9927, "contam": 0.0, "clusters": 1465, "ok": true, "info_err": 0}
+{"name": "organick", "method": "tbma", "cov": 4.0, "seed": 101, "set": 1, "sec": 3.1, "dedup": false, "clustered": true, "purity": 1.0, "recall": 0.9593, "contam": 0.0, "clusters": 1660, "ok": true}
+{"name": "organick", "method": "turbo", "cov": 3.5, "seed": 101, "set": 1, "sec": 7.5, "dedup": true, "clustered": true, "purity": 1.0, "recall": 0.9597, "contam": 0.0, "clusters": 1608, "ok": true, "info_err": 0}
+{"name": "meiser_unaged", "method": "tbma", "cov": 5.25, "seed": 101, "set": 1, "sec": 3.2, "dedup": true, "clustered": true, "purity": 1.0, "recall": 0.8912, "contam": 0.0, "clusters": 2224, "ok": true}
+{"name": "meiser_unaged", "method": "turbo", "cov": 4.0, "seed": 101, "set": 1, "sec": 8.6, "dedup": true, "clustered": true, "purity": 1.0, "recall": 0.8902, "contam": 0.0, "clusters": 2026, "ok": true, "info_err": 0}
+{"name": "cnr", "method": "tbma_pil", "cov": 6.5, "seed": 101, "set": 1, "sec": 5.9, "dedup": true, "clustered": true, "purity": 0.9318, "recall": 0.924, "contam": 0.0688, "clusters": 1405, "ok": false}
+{"name": "cnr", "method": "turbo", "cov": 4.0, "seed": 101, "set": 1, "sec": 14.7, "dedup": true, "clustered": true, "purity": 0.9386, "recall": 0.9199, "contam": 0.0626, "clusters": 1379, "ok": false, "info_err": 18043}
+{"name": "chandak0", "method": "turbo", "cov": 3.25, "seed": 101, "set": 1, "sec": 11.6, "dedup": true, "clustered": true, "purity": 1.0, "recall": 0.7912, "contam": 0.0, "clusters": 2186, "ok": false, "info_err": 4586}
+{"name": "chandak0", "method": "tbma_pil", "cov": 3.75, "seed": 101, "set": 1, "sec": 4.8, "dedup": true, "clustered": true, "purity": 1.0, "recall": 0.8115, "contam": 0.0, "clusters": 2206, "ok": false}
+{"name": "antk_f1", "method": "tbma_pil", "cov": 5.0, "seed": 101, "set": 1, "sec": 2.6, "dedup": true, "clustered": true, "purity": 0.9975, "recall": 0.7747, "contam": 0.0028, "clusters": 2772, "ok": false}
+{"name": "antk_f1", "method": "turbo", "cov": 4.0, "seed": 101, "set": 1, "sec": 5.6, "dedup": true, "clustered": true, "purity": 0.9983, "recall": 0.7688, "contam": 0.002, "clusters": 2583, "ok": false, "info_err": 9378}
+{"name": "lietard_capped", "method": "turbo", "cov": 3.25, "seed": 101, "set": 1, "sec": 4.5, "dedup": true, "clustered": true, "purity": 0.9992, "recall": 0.8407, "contam": 0.001, "clusters": 2062, "ok": true, "info_err": 0}
+{"name": "lietard_capped", "method": "tbma_pil", "cov": 3.75, "seed": 101, "set": 1, "sec": 2.6, "dedup": true, "clustered": true, "purity": 0.9995, "recall": 0.8477, "contam": 0.0006, "clusters": 2156, "ok": false}

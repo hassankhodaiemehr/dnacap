@@ -1,0 +1,12 @@
+Aage3 paper_const pi,pd,ps 0.0 0.00077 0.00047 ll -1.131 AIR1 1.9876 +- 0.0004 thmG 1.9871 UB1 1.9918 t 5
+Aage3 geom_pos_full pi,pd,ps 0.0 0.00076 0.00047 ll -1.118 AIR1 1.9878 +- 0.0004 thmG 1.9874 UB1 1.992 t 17
+Aage3 k 1 AIR 1.984 +- 0.0019 cons rates 0.0 0.0007 0.00038 exact 0.885 t 19
+Aage3 k 2 AIR 1.9843 +- 0.0019 cons rates 0.0 0.00091 0.00061 exact 0.886 t 20
+Aage3 k 3 AIR 1.9908 +- 0.0017 cons rates 0.0 0.0004 0.00013 exact 0.942 t 22
+Aage3 k 4 AIR 1.9917 +- 0.0016 cons rates 0.0 0.00021 0.0002 exact 0.952 t 24
+Aage3 k 5 AIR 1.9941 +- 0.0015 cons rates 0.0 0.00021 0.00013 exact 0.973 t 26
+Aage3 k 6 AIR 1.9931 +- 0.002 cons rates 0.0 0.00025 8e-05 exact 0.974 t 27
+Aage3 k 8 AIR 1.9964 +- 0.0012 cons rates 0.0 9e-05 6e-05 exact 0.985 t 29
+Aage3 k 10 AIR 1.9983 +- 0.0009 cons rates 0.0 3e-05 0.0 exact 0.993 t 32
+Aage3 k 12 AIR 1.9971 +- 0.0019 cons rates 0.0 0.00016 4e-05 exact 0.993 t 34
+DONE Aage3 34

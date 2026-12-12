@@ -1,0 +1,672 @@
+read deduplication: OFF
+118 coverage points, 118 still active, 8 CPU workers, budget 19.0 h
+ 0.26 h  song_0d         iterative  c=5     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 0.34 h  song_0d         iterative  c=4.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 0.39 h  dnaf_illu       iterative  c=4.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 0.48 h  song_0d         iterative  c=4.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 0.55 h  song_0d         iterative  c=4     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 0.60 h  dnaf_illu       iterative  c=4     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 0.66 h  song_0d         iterative  c=3.75  n= 10 fail=  2 FER=0.200 [0.011,0.648]  active=117
+ 0.69 h  dnaf_illu       iterative  c=3.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 0.78 h  song_0d         iterative  c=3.5   n= 10 fail=  9 FER=0.900 [0.456,0.999]  active=117
+ 0.81 h  dnaf_illu       iterative  c=3.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 0.85 h  song_0d         iterative  c=3.25  n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 0.89 h  dnaf_illu       iterative  c=3.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 0.94 h  song_0d         iterative  c=3     n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 0.96 h  dnaf_illu       iterative  c=3     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 0.99 h  dnaf_illu       iterative  c=2.75  n= 10 fail=  8 FER=0.800 [0.352,0.989]  active=117
+ 1.00 h  cnr             tbma_pil   c=7     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.00 h  cnr             tbma_pil   c=6.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.01 h  cnr             tbma_pil   c=6.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.01 h  meiser_unaged   tbma       c=6     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.01 h  meiser_unaged   abpoa      c=6     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.01 h  cnr             tbma_pil   c=6     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.01 h  dnaf_illu       iterative  c=2.5   n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.01 h  cnr             tbma_pil   c=5.75  n= 10 fail=  1 FER=0.100 [0.001,0.544]  active=117
+ 1.02 h  meiser_unaged   tbma       c=5.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.02 h  meiser_unaged   abpoa      c=5.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.02 h  antk_f1         tbma_pil   c=5.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.02 h  cnr             tbma_pil   c=5.5   n= 10 fail=  3 FER=0.300 [0.037,0.735]  active=117
+ 1.02 h  meiser_unaged   tbma       c=5.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.02 h  meiser_unaged   abpoa      c=5.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.03 h  cnr             tbma_pil   c=5.25  n= 10 fail=  6 FER=0.600 [0.191,0.923]  active=117
+ 1.03 h  song_0d         abpoa      c=5     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.03 h  song_0d         tbma       c=5     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.03 h  organick        abpoa      c=5     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.03 h  meiser_unaged   tbma       c=5     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.03 h  meiser_unaged   abpoa      c=5     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.04 h  antk_f1         tbma_pil   c=5     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.04 h  cnr             tbma_pil   c=5     n= 10 fail=  8 FER=0.800 [0.352,0.989]  active=117
+ 1.04 h  meiser_unaged   tbma       c=4.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.04 h  antk_f1         tbma_pil   c=4.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.04 h  meiser_unaged   abpoa      c=4.75  n= 10 fail=  2 FER=0.200 [0.011,0.648]  active=117
+ 1.05 h  song_0d         abpoa      c=4.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.05 h  dnaf_illu       abpoa      c=4.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.05 h  song_0d         tbma       c=4.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.05 h  organick        tbma       c=4.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.05 h  organick        abpoa      c=4.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.05 h  meiser_unaged   tbma       c=4.5   n= 10 fail=  1 FER=0.100 [0.001,0.544]  active=117
+ 1.05 h  meiser_unaged   abpoa      c=4.5   n= 10 fail=  7 FER=0.700 [0.265,0.963]  active=117
+ 1.05 h  chandak0        tbma_pil   c=4.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.05 h  antk_f1         tbma_pil   c=4.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.06 h  song_0d         abpoa      c=4.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.06 h  song_0d         tbma       c=4.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.06 h  organick        abpoa      c=4.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.06 h  meiser_unaged   tbma       c=4.25  n= 10 fail=  2 FER=0.200 [0.011,0.648]  active=117
+ 1.07 h  meiser_unaged   abpoa      c=4.25  n= 10 fail=  9 FER=0.900 [0.456,0.999]  active=117
+ 1.07 h  antk_f1         tbma_pil   c=4.25  n= 10 fail=  1 FER=0.100 [0.001,0.544]  active=117
+ 1.07 h  song_0d         tbma       c=4     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.07 h  song_0d         abpoa      c=4     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.07 h  dnaf_illu       abpoa      c=4     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.07 h  dnaf_illu       tbma       c=4     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.07 h  organick        tbma       c=4     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.08 h  organick        abpoa      c=4     n= 10 fail=  2 FER=0.200 [0.011,0.648]  active=117
+ 1.08 h  meiser_unaged   tbma       c=4     n= 10 fail=  7 FER=0.700 [0.265,0.963]  active=117
+ 1.08 h  meiser_unaged   abpoa      c=4     n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.08 h  dnaf_nano       tbma_pil   c=4     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.08 h  chandak0        tbma_pil   c=4     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.08 h  antk_f1         tbma_pil   c=4     n= 10 fail=  7 FER=0.700 [0.265,0.963]  active=117
+ 1.09 h  song_0d         tbma       c=3.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.09 h  dnaf_illu       abpoa      c=3.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.09 h  song_0d         abpoa      c=3.75  n= 10 fail=  4 FER=0.400 [0.077,0.809]  active=117
+ 1.09 h  organick        tbma       c=3.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.09 h  organick        abpoa      c=3.75  n= 10 fail=  7 FER=0.700 [0.265,0.963]  active=117
+ 1.09 h  chandak0        tbma_pil   c=3.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.10 h  antk_f1         tbma_pil   c=3.75  n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.10 h  lietard_capped  tbma_pil   c=3.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.10 h  song_0d         tbma       c=3.5   n= 10 fail=  2 FER=0.200 [0.011,0.648]  active=117
+ 1.10 h  song_0d         abpoa      c=3.5   n= 10 fail=  8 FER=0.800 [0.352,0.989]  active=117
+ 1.10 h  dnaf_illu       abpoa      c=3.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.10 h  dnaf_illu       tbma       c=3.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.11 h  organick        tbma       c=3.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.11 h  organick        abpoa      c=3.5   n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.11 h  dnaf_nano       tbma_pil   c=3.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.11 h  chandak0        tbma_pil   c=3.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.11 h  antk_f1         tbma_pil   c=3.5   n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.11 h  lietard_capped  tbma_pil   c=3.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.12 h  song_0d         tbma       c=3.25  n= 10 fail=  9 FER=0.900 [0.456,0.999]  active=117
+ 1.12 h  song_0d         abpoa      c=3.25  n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.12 h  dnaf_illu       abpoa      c=3.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.12 h  dnaf_illu       tbma       c=3.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.13 h  organick        tbma       c=3.25  n= 10 fail=  4 FER=0.400 [0.077,0.809]  active=117
+ 1.13 h  organick        abpoa      c=3.25  n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.13 h  dnaf_nano       tbma_pil   c=3.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.13 h  chandak0        tbma_pil   c=3.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.13 h  lietard_capped  tbma_pil   c=3.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.14 h  song_0d         tbma       c=3     n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.14 h  song_0d         abpoa      c=3     n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.14 h  dnaf_illu       tbma       c=3     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.14 h  dnaf_illu       abpoa      c=3     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.15 h  organick        tbma       c=3     n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.15 h  organick        abpoa      c=3     n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.15 h  dnaf_nano       tbma_pil   c=3     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.16 h  chandak0        tbma_pil   c=3     n= 10 fail=  5 FER=0.500 [0.128,0.872]  active=117
+ 1.16 h  lietard_capped  tbma_pil   c=3     n= 10 fail=  2 FER=0.200 [0.011,0.648]  active=117
+ 1.16 h  dnaf_illu       tbma       c=2.75  n= 10 fail=  4 FER=0.400 [0.077,0.809]  active=117
+ 1.16 h  dnaf_illu       abpoa      c=2.75  n= 10 fail=  7 FER=0.700 [0.265,0.963]  active=117
+ 1.17 h  organick        tbma       c=2.75  n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.17 h  dnaf_nano       tbma_pil   c=2.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=117
+ 1.17 h  chandak0        tbma_pil   c=2.75  n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.17 h  lietard_capped  tbma_pil   c=2.75  n= 10 fail=  9 FER=0.900 [0.456,0.999]  active=117
+ 1.18 h  dnaf_illu       tbma       c=2.5   n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.18 h  dnaf_illu       abpoa      c=2.5   n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.19 h  organick        tbma       c=2.5   n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.19 h  dnaf_nano       tbma_pil   c=2.5   n= 10 fail=  8 FER=0.800 [0.352,0.989]  active=117
+ 1.19 h  chandak0        tbma_pil   c=2.5   n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.19 h  lietard_capped  tbma_pil   c=2.5   n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.20 h  dnaf_illu       tbma       c=2.25  n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.20 h  dnaf_nano       tbma_pil   c=2.25  n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.21 h  dnaf_illu       tbma       c=2     n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.21 h  dnaf_nano       tbma_pil   c=2     n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=117
+ 1.39 h  song_0d         iterative  c=5     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=117
+ 1.44 h  song_0d         iterative  c=4.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=117
+ 1.49 h  dnaf_illu       iterative  c=4.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=117
+ 1.57 h  song_0d         iterative  c=4.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=117
+ 1.66 h  song_0d         iterative  c=4     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=117
+ 1.69 h  dnaf_illu       iterative  c=4     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=117
+ 1.76 h  song_0d         iterative  c=3.75  n= 20 fail=  7 FER=0.350 [0.114,0.657]  active=117
+ 1.80 h  dnaf_illu       iterative  c=3.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=116
+ 1.86 h  song_0d         iterative  c=3.5   n= 20 fail= 19 FER=0.950 [0.683,1.000]  active=116
+ 1.90 h  dnaf_illu       iterative  c=3.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=115
+ 1.96 h  song_0d         iterative  c=3.25  n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=115
+ 1.98 h  dnaf_illu       iterative  c=3.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=114
+ 2.05 h  song_0d         iterative  c=3     n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=114
+ 2.08 h  dnaf_illu       iterative  c=3     n= 20 fail=  2 FER=0.100 [0.005,0.387]  active=113
+ 2.10 h  cnr             tbma_pil   c=7     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=113
+ 2.11 h  cnr             tbma_pil   c=6.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=113
+ 2.11 h  cnr             tbma_pil   c=6.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=113
+ 2.11 h  meiser_unaged   tbma       c=6     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=113
+ 2.11 h  dnaf_illu       iterative  c=2.75  n= 20 fail= 17 FER=0.850 [0.551,0.982]  active=113
+ 2.11 h  meiser_unaged   abpoa      c=6     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=112
+ 2.12 h  cnr             tbma_pil   c=6     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=112
+ 2.15 h  cnr             tbma_pil   c=5.75  n= 20 fail=  1 FER=0.050 [0.000,0.317]  active=112
+ 2.16 h  meiser_unaged   tbma       c=5.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=112
+ 2.16 h  meiser_unaged   abpoa      c=5.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=112
+ 2.16 h  antk_f1         tbma_pil   c=5.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=112
+ 2.16 h  cnr             tbma_pil   c=5.5   n= 20 fail=  5 FER=0.250 [0.058,0.560]  active=112
+ 2.16 h  meiser_unaged   tbma       c=5.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=112
+ 2.16 h  meiser_unaged   abpoa      c=5.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=112
+ 2.17 h  dnaf_illu       iterative  c=2.5   n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=112
+ 2.17 h  cnr             tbma_pil   c=5.25  n= 20 fail= 11 FER=0.550 [0.257,0.819]  active=111
+ 2.17 h  song_0d         abpoa      c=5     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=110
+ 2.17 h  organick        abpoa      c=5     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=110
+ 2.17 h  song_0d         tbma       c=5     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=110
+ 2.17 h  meiser_unaged   tbma       c=5     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=110
+ 2.17 h  antk_f1         tbma_pil   c=5     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=110
+ 2.17 h  meiser_unaged   abpoa      c=5     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=110
+ 2.18 h  cnr             tbma_pil   c=5     n= 20 fail= 17 FER=0.850 [0.551,0.982]  active=110
+ 2.18 h  antk_f1         tbma_pil   c=4.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=109
+ 2.18 h  meiser_unaged   tbma       c=4.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=109
+ 2.18 h  meiser_unaged   abpoa      c=4.75  n= 20 fail=  4 FER=0.200 [0.036,0.507]  active=109
+ 2.18 h  song_0d         abpoa      c=4.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=109
+ 2.18 h  dnaf_illu       abpoa      c=4.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=109
+ 2.19 h  song_0d         tbma       c=4.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=109
+ 2.19 h  organick        tbma       c=4.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=109
+ 2.19 h  organick        abpoa      c=4.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=109
+ 2.19 h  meiser_unaged   tbma       c=4.5   n= 20 fail=  3 FER=0.150 [0.018,0.449]  active=109
+ 2.20 h  meiser_unaged   abpoa      c=4.5   n= 20 fail= 15 FER=0.750 [0.440,0.942]  active=109
+ 2.20 h  chandak0        tbma_pil   c=4.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=108
+ 2.20 h  antk_f1         tbma_pil   c=4.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=108
+ 2.20 h  song_0d         abpoa      c=4.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=108
+ 2.20 h  organick        abpoa      c=4.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=108
+ 2.20 h  song_0d         tbma       c=4.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=108
+ 2.21 h  meiser_unaged   tbma       c=4.25  n= 20 fail=  9 FER=0.450 [0.181,0.743]  active=108
+ 2.21 h  meiser_unaged   abpoa      c=4.25  n= 20 fail= 19 FER=0.950 [0.683,1.000]  active=107
+ 2.21 h  antk_f1         tbma_pil   c=4.25  n= 20 fail=  1 FER=0.050 [0.000,0.317]  active=106
+ 2.21 h  song_0d         tbma       c=4     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=106
+ 2.21 h  dnaf_illu       abpoa      c=4     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=106
+ 2.21 h  song_0d         abpoa      c=4     n= 20 fail=  1 FER=0.050 [0.000,0.317]  active=106
+ 2.22 h  dnaf_illu       tbma       c=4     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=106
+ 2.22 h  organick        tbma       c=4     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=106
+ 2.22 h  organick        abpoa      c=4     n= 20 fail=  2 FER=0.100 [0.005,0.387]  active=106
+ 2.22 h  meiser_unaged   tbma       c=4     n= 20 fail= 17 FER=0.850 [0.551,0.982]  active=106
+ 2.22 h  meiser_unaged   abpoa      c=4     n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=105
+ 2.23 h  dnaf_nano       tbma_pil   c=4     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=104
+ 2.23 h  chandak0        tbma_pil   c=4     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=104
+ 2.23 h  antk_f1         tbma_pil   c=4     n= 20 fail= 13 FER=0.650 [0.343,0.886]  active=104
+ 2.23 h  dnaf_illu       abpoa      c=3.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=103
+ 2.23 h  song_0d         tbma       c=3.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=103
+ 2.24 h  song_0d         abpoa      c=3.75  n= 20 fail=  9 FER=0.450 [0.181,0.743]  active=103
+ 2.24 h  organick        tbma       c=3.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=102
+ 2.24 h  organick        abpoa      c=3.75  n= 20 fail= 13 FER=0.650 [0.343,0.886]  active=102
+ 2.24 h  chandak0        tbma_pil   c=3.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=101
+ 2.24 h  antk_f1         tbma_pil   c=3.75  n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=101
+ 2.24 h  lietard_capped  tbma_pil   c=3.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=100
+ 2.25 h  song_0d         tbma       c=3.5   n= 20 fail=  4 FER=0.200 [0.036,0.507]  active=100
+ 2.25 h  dnaf_illu       abpoa      c=3.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=100
+ 2.25 h  song_0d         abpoa      c=3.5   n= 20 fail= 16 FER=0.800 [0.493,0.964]  active=100
+ 2.25 h  dnaf_illu       tbma       c=3.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=99
+ 2.25 h  organick        tbma       c=3.5   n= 20 fail=  1 FER=0.050 [0.000,0.317]  active=99
+ 2.26 h  organick        abpoa      c=3.5   n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=99
+ 2.26 h  dnaf_nano       tbma_pil   c=3.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=98
+ 2.26 h  chandak0        tbma_pil   c=3.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=98
+ 2.26 h  antk_f1         tbma_pil   c=3.5   n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=98
+ 2.26 h  lietard_capped  tbma_pil   c=3.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=97
+ 2.27 h  song_0d         tbma       c=3.25  n= 20 fail= 18 FER=0.900 [0.613,0.995]  active=97
+ 2.27 h  dnaf_illu       abpoa      c=3.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=96
+ 2.27 h  song_0d         abpoa      c=3.25  n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=96
+ 2.27 h  dnaf_illu       tbma       c=3.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=95
+ 2.28 h  organick        tbma       c=3.25  n= 20 fail=  6 FER=0.300 [0.085,0.610]  active=95
+ 2.28 h  organick        abpoa      c=3.25  n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=95
+ 2.28 h  dnaf_nano       tbma_pil   c=3.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=94
+ 2.28 h  chandak0        tbma_pil   c=3.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=94
+ 2.28 h  lietard_capped  tbma_pil   c=3.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=94
+ 2.29 h  song_0d         tbma       c=3     n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=94
+ 2.29 h  song_0d         abpoa      c=3     n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=93
+ 2.30 h  dnaf_illu       tbma       c=3     n= 20 fail=  1 FER=0.050 [0.000,0.317]  active=92
+ 2.30 h  dnaf_illu       abpoa      c=3     n= 20 fail=  2 FER=0.100 [0.005,0.387]  active=92
+ 2.30 h  organick        tbma       c=3     n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=92
+ 2.30 h  organick        abpoa      c=3     n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=91
+ 2.30 h  dnaf_nano       tbma_pil   c=3     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=90
+ 2.30 h  chandak0        tbma_pil   c=3     n= 20 fail= 10 FER=0.500 [0.218,0.782]  active=90
+ 2.30 h  lietard_capped  tbma_pil   c=3     n= 20 fail=  5 FER=0.250 [0.058,0.560]  active=89
+ 2.31 h  dnaf_illu       tbma       c=2.75  n= 20 fail= 12 FER=0.600 [0.299,0.854]  active=89
+ 2.31 h  dnaf_illu       abpoa      c=2.75  n= 20 fail= 15 FER=0.750 [0.440,0.942]  active=88
+ 2.32 h  organick        tbma       c=2.75  n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=87
+ 2.32 h  dnaf_nano       tbma_pil   c=2.75  n= 20 fail=  2 FER=0.100 [0.005,0.387]  active=86
+ 2.32 h  chandak0        tbma_pil   c=2.75  n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=86
+ 2.32 h  lietard_capped  tbma_pil   c=2.75  n= 20 fail= 19 FER=0.950 [0.683,1.000]  active=85
+ 2.33 h  dnaf_illu       tbma       c=2.5   n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=84
+ 2.33 h  dnaf_illu       abpoa      c=2.5   n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=83
+ 2.34 h  organick        tbma       c=2.5   n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=82
+ 2.34 h  dnaf_nano       tbma_pil   c=2.5   n= 20 fail= 17 FER=0.850 [0.551,0.982]  active=81
+ 2.34 h  chandak0        tbma_pil   c=2.5   n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=80
+ 2.34 h  lietard_capped  tbma_pil   c=2.5   n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=79
+ 2.35 h  dnaf_illu       tbma       c=2.25  n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=78
+ 2.35 h  dnaf_nano       tbma_pil   c=2.25  n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=77
+ 2.36 h  dnaf_illu       tbma       c=2     n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=76
+ 2.36 h  dnaf_nano       tbma_pil   c=2     n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=75
+ 2.59 h  song_0d         iterative  c=5     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 2.66 h  song_0d         iterative  c=4.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 2.73 h  dnaf_illu       iterative  c=4.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 2.80 h  song_0d         iterative  c=4.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 2.89 h  song_0d         iterative  c=4     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 2.93 h  dnaf_illu       iterative  c=4     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 2.98 h  dnaf_illu       iterative  c=3.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.01 h  dnaf_illu       iterative  c=3.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.06 h  dnaf_illu       iterative  c=3.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.06 h  cnr             tbma_pil   c=7     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.06 h  cnr             tbma_pil   c=6.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.07 h  cnr             tbma_pil   c=6.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.07 h  meiser_unaged   tbma       c=6     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.07 h  meiser_unaged   abpoa      c=6     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.07 h  cnr             tbma_pil   c=6     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.08 h  cnr             tbma_pil   c=5.75  n= 30 fail=  1 FER=0.033 [0.000,0.223]  active=74
+ 3.08 h  dnaf_illu       iterative  c=3     n= 30 fail=  3 FER=0.100 [0.012,0.320]  active=74
+ 3.08 h  meiser_unaged   tbma       c=5.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.08 h  meiser_unaged   abpoa      c=5.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.08 h  antk_f1         tbma_pil   c=5.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.08 h  cnr             tbma_pil   c=5.5   n= 30 fail=  7 FER=0.233 [0.073,0.480]  active=74
+ 3.08 h  meiser_unaged   tbma       c=5.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.08 h  meiser_unaged   abpoa      c=5.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.08 h  song_0d         abpoa      c=5     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.09 h  organick        abpoa      c=5     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.09 h  song_0d         tbma       c=5     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.09 h  meiser_unaged   tbma       c=5     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.09 h  antk_f1         tbma_pil   c=5     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.09 h  meiser_unaged   abpoa      c=5     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.09 h  antk_f1         tbma_pil   c=4.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.09 h  meiser_unaged   tbma       c=4.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.10 h  meiser_unaged   abpoa      c=4.75  n= 30 fail=  7 FER=0.233 [0.073,0.480]  active=74
+ 3.10 h  song_0d         abpoa      c=4.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.10 h  dnaf_illu       abpoa      c=4.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.10 h  song_0d         tbma       c=4.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.10 h  organick        tbma       c=4.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.10 h  organick        abpoa      c=4.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.10 h  meiser_unaged   tbma       c=4.5   n= 30 fail=  4 FER=0.133 [0.023,0.363]  active=74
+ 3.10 h  chandak0        tbma_pil   c=4.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.10 h  antk_f1         tbma_pil   c=4.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.10 h  song_0d         abpoa      c=4.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.10 h  organick        abpoa      c=4.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.11 h  antk_f1         tbma_pil   c=4.25  n= 30 fail=  1 FER=0.033 [0.000,0.223]  active=74
+ 3.11 h  song_0d         tbma       c=4.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.11 h  dnaf_illu       abpoa      c=4     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.11 h  song_0d         tbma       c=4     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.11 h  song_0d         abpoa      c=4     n= 30 fail=  1 FER=0.033 [0.000,0.223]  active=74
+ 3.11 h  dnaf_illu       tbma       c=4     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.12 h  organick        tbma       c=4     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.12 h  organick        abpoa      c=4     n= 30 fail=  2 FER=0.067 [0.004,0.274]  active=74
+ 3.12 h  dnaf_nano       tbma_pil   c=4     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.12 h  chandak0        tbma_pil   c=4     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.12 h  dnaf_illu       abpoa      c=3.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.12 h  song_0d         tbma       c=3.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.12 h  organick        tbma       c=3.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.12 h  lietard_capped  tbma_pil   c=3.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.12 h  chandak0        tbma_pil   c=3.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.13 h  dnaf_illu       abpoa      c=3.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.13 h  song_0d         tbma       c=3.5   n= 30 fail=  4 FER=0.133 [0.023,0.363]  active=74
+ 3.13 h  dnaf_illu       tbma       c=3.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.13 h  organick        tbma       c=3.5   n= 30 fail=  1 FER=0.033 [0.000,0.223]  active=74
+ 3.13 h  dnaf_nano       tbma_pil   c=3.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.13 h  chandak0        tbma_pil   c=3.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.13 h  lietard_capped  tbma_pil   c=3.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.13 h  dnaf_illu       abpoa      c=3.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.13 h  dnaf_illu       tbma       c=3.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=74
+ 3.14 h  organick        tbma       c=3.25  n= 30 fail=  9 FER=0.300 [0.114,0.550]  active=74
+ 3.14 h  dnaf_nano       tbma_pil   c=3.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=73
+ 3.14 h  lietard_capped  tbma_pil   c=3.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=73
+ 3.14 h  chandak0        tbma_pil   c=3.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=73
+ 3.14 h  dnaf_illu       tbma       c=3     n= 30 fail=  2 FER=0.067 [0.004,0.274]  active=73
+ 3.14 h  dnaf_illu       abpoa      c=3     n= 30 fail=  3 FER=0.100 [0.012,0.320]  active=73
+ 3.14 h  dnaf_nano       tbma_pil   c=3     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=73
+ 3.14 h  lietard_capped  tbma_pil   c=3     n= 30 fail=  7 FER=0.233 [0.073,0.480]  active=73
+ 3.14 h  dnaf_nano       tbma_pil   c=2.75  n= 30 fail=  3 FER=0.100 [0.012,0.320]  active=73
+ 3.31 h  song_0d         iterative  c=5     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.36 h  song_0d         iterative  c=4.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.41 h  dnaf_illu       iterative  c=4.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.48 h  song_0d         iterative  c=4.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.57 h  song_0d         iterative  c=4     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.60 h  dnaf_illu       iterative  c=4     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.64 h  dnaf_illu       iterative  c=3.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.69 h  dnaf_illu       iterative  c=3.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.69 h  cnr             tbma_pil   c=7     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.70 h  cnr             tbma_pil   c=6.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.70 h  cnr             tbma_pil   c=6.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.70 h  meiser_unaged   tbma       c=6     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.70 h  meiser_unaged   abpoa      c=6     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.70 h  cnr             tbma_pil   c=6     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.70 h  cnr             tbma_pil   c=5.75  n= 40 fail=  1 FER=0.025 [0.000,0.172]  active=73
+ 3.71 h  dnaf_illu       iterative  c=3.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.73 h  meiser_unaged   tbma       c=5.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.73 h  meiser_unaged   abpoa      c=5.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.73 h  antk_f1         tbma_pil   c=5.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.74 h  cnr             tbma_pil   c=5.5   n= 40 fail=  8 FER=0.200 [0.068,0.405]  active=73
+ 3.74 h  meiser_unaged   tbma       c=5.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.74 h  meiser_unaged   abpoa      c=5.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.74 h  song_0d         abpoa      c=5     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.74 h  organick        abpoa      c=5     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.75 h  song_0d         tbma       c=5     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.75 h  meiser_unaged   tbma       c=5     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.75 h  antk_f1         tbma_pil   c=5     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.75 h  meiser_unaged   abpoa      c=5     n= 40 fail=  1 FER=0.025 [0.000,0.172]  active=73
+ 3.75 h  antk_f1         tbma_pil   c=4.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.75 h  dnaf_illu       iterative  c=3     n= 40 fail=  5 FER=0.125 [0.028,0.315]  active=73
+ 3.75 h  meiser_unaged   tbma       c=4.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.76 h  song_0d         abpoa      c=4.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.76 h  meiser_unaged   abpoa      c=4.75  n= 40 fail= 10 FER=0.250 [0.100,0.461]  active=73
+ 3.76 h  dnaf_illu       abpoa      c=4.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.76 h  song_0d         tbma       c=4.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.76 h  organick        tbma       c=4.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.76 h  organick        abpoa      c=4.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.76 h  meiser_unaged   tbma       c=4.5   n= 40 fail=  4 FER=0.100 [0.017,0.283]  active=73
+ 3.76 h  chandak0        tbma_pil   c=4.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.76 h  antk_f1         tbma_pil   c=4.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.76 h  song_0d         abpoa      c=4.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.77 h  organick        abpoa      c=4.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.77 h  antk_f1         tbma_pil   c=4.25  n= 40 fail=  2 FER=0.050 [0.003,0.212]  active=73
+ 3.77 h  dnaf_illu       abpoa      c=4     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.77 h  song_0d         tbma       c=4.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.77 h  song_0d         tbma       c=4     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.77 h  song_0d         abpoa      c=4     n= 40 fail=  1 FER=0.025 [0.000,0.172]  active=73
+ 3.78 h  dnaf_illu       tbma       c=4     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.78 h  organick        tbma       c=4     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.78 h  organick        abpoa      c=4     n= 40 fail=  3 FER=0.075 [0.009,0.248]  active=73
+ 3.78 h  dnaf_nano       tbma_pil   c=4     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.78 h  chandak0        tbma_pil   c=4     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.78 h  dnaf_illu       abpoa      c=3.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.78 h  organick        tbma       c=3.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.78 h  lietard_capped  tbma_pil   c=3.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.78 h  song_0d         tbma       c=3.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.78 h  chandak0        tbma_pil   c=3.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.78 h  dnaf_illu       abpoa      c=3.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.79 h  song_0d         tbma       c=3.5   n= 40 fail=  4 FER=0.100 [0.017,0.283]  active=73
+ 3.79 h  dnaf_illu       tbma       c=3.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.79 h  organick        tbma       c=3.5   n= 40 fail=  1 FER=0.025 [0.000,0.172]  active=73
+ 3.79 h  dnaf_nano       tbma_pil   c=3.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.79 h  chandak0        tbma_pil   c=3.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.79 h  lietard_capped  tbma_pil   c=3.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.79 h  dnaf_illu       abpoa      c=3.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.80 h  dnaf_illu       tbma       c=3.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.80 h  lietard_capped  tbma_pil   c=3.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.80 h  dnaf_nano       tbma_pil   c=3.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.80 h  chandak0        tbma_pil   c=3.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.80 h  dnaf_illu       tbma       c=3     n= 40 fail=  2 FER=0.050 [0.003,0.212]  active=73
+ 3.80 h  dnaf_illu       abpoa      c=3     n= 40 fail=  3 FER=0.075 [0.009,0.248]  active=73
+ 3.80 h  dnaf_nano       tbma_pil   c=3     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=73
+ 3.80 h  lietard_capped  tbma_pil   c=3     n= 40 fail= 10 FER=0.250 [0.100,0.461]  active=73
+ 3.81 h  dnaf_nano       tbma_pil   c=2.75  n= 40 fail=  3 FER=0.075 [0.009,0.248]  active=73
+ 3.97 h  song_0d         iterative  c=5     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.03 h  song_0d         iterative  c=4.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.07 h  dnaf_illu       iterative  c=4.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.15 h  song_0d         iterative  c=4.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.23 h  song_0d         iterative  c=4     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.26 h  dnaf_illu       iterative  c=4     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.30 h  dnaf_illu       iterative  c=3.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.33 h  cnr             tbma_pil   c=7     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.33 h  cnr             tbma_pil   c=6.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.33 h  cnr             tbma_pil   c=6.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.34 h  meiser_unaged   tbma       c=6     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.34 h  meiser_unaged   abpoa      c=6     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.34 h  cnr             tbma_pil   c=6     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.34 h  cnr             tbma_pil   c=5.75  n= 50 fail=  2 FER=0.040 [0.002,0.173]  active=73
+ 4.35 h  dnaf_illu       iterative  c=3.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.37 h  meiser_unaged   tbma       c=5.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.37 h  meiser_unaged   abpoa      c=5.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.37 h  antk_f1         tbma_pil   c=5.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.37 h  cnr             tbma_pil   c=5.5   n= 50 fail= 11 FER=0.220 [0.092,0.403]  active=73
+ 4.37 h  meiser_unaged   tbma       c=5.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.37 h  meiser_unaged   abpoa      c=5.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.37 h  song_0d         abpoa      c=5     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.37 h  organick        abpoa      c=5     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.38 h  song_0d         tbma       c=5     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.38 h  meiser_unaged   tbma       c=5     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.38 h  antk_f1         tbma_pil   c=5     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.38 h  meiser_unaged   abpoa      c=5     n= 50 fail=  1 FER=0.020 [0.000,0.139]  active=73
+ 4.38 h  antk_f1         tbma_pil   c=4.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.39 h  dnaf_illu       iterative  c=3.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.41 h  meiser_unaged   tbma       c=4.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.41 h  song_0d         abpoa      c=4.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.41 h  dnaf_illu       abpoa      c=4.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=73
+ 4.41 h  meiser_unaged   abpoa      c=4.75  n= 50 fail= 12 FER=0.240 [0.106,0.425]  active=73
+ 4.41 h  song_0d         tbma       c=4.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.42 h  organick        tbma       c=4.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.42 h  organick        abpoa      c=4.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.42 h  meiser_unaged   tbma       c=4.5   n= 50 fail=  4 FER=0.080 [0.014,0.231]  active=72
+ 4.42 h  chandak0        tbma_pil   c=4.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.42 h  antk_f1         tbma_pil   c=4.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.42 h  song_0d         abpoa      c=4.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.42 h  organick        abpoa      c=4.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.42 h  antk_f1         tbma_pil   c=4.25  n= 50 fail=  3 FER=0.060 [0.007,0.203]  active=72
+ 4.42 h  dnaf_illu       abpoa      c=4     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.43 h  song_0d         tbma       c=4.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.43 h  dnaf_illu       iterative  c=3     n= 50 fail=  7 FER=0.140 [0.042,0.309]  active=72
+ 4.43 h  song_0d         tbma       c=4     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.43 h  song_0d         abpoa      c=4     n= 50 fail=  1 FER=0.020 [0.000,0.139]  active=72
+ 4.43 h  dnaf_illu       tbma       c=4     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.44 h  organick        tbma       c=4     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.44 h  organick        abpoa      c=4     n= 50 fail=  3 FER=0.060 [0.007,0.203]  active=72
+ 4.44 h  dnaf_nano       tbma_pil   c=4     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.44 h  chandak0        tbma_pil   c=4     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.44 h  dnaf_illu       abpoa      c=3.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.44 h  lietard_capped  tbma_pil   c=3.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.44 h  organick        tbma       c=3.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.44 h  chandak0        tbma_pil   c=3.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.44 h  song_0d         tbma       c=3.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.44 h  dnaf_illu       abpoa      c=3.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.45 h  song_0d         tbma       c=3.5   n= 50 fail=  4 FER=0.080 [0.014,0.231]  active=72
+ 4.45 h  dnaf_illu       tbma       c=3.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.45 h  organick        tbma       c=3.5   n= 50 fail=  2 FER=0.040 [0.002,0.173]  active=72
+ 4.45 h  dnaf_nano       tbma_pil   c=3.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.45 h  chandak0        tbma_pil   c=3.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.45 h  lietard_capped  tbma_pil   c=3.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.45 h  dnaf_illu       abpoa      c=3.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.46 h  lietard_capped  tbma_pil   c=3.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.46 h  dnaf_illu       tbma       c=3.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.46 h  dnaf_nano       tbma_pil   c=3.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.46 h  chandak0        tbma_pil   c=3.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.46 h  dnaf_illu       tbma       c=3     n= 50 fail=  2 FER=0.040 [0.002,0.173]  active=72
+ 4.46 h  dnaf_illu       abpoa      c=3     n= 50 fail=  3 FER=0.060 [0.007,0.203]  active=72
+ 4.46 h  dnaf_nano       tbma_pil   c=3     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=72
+ 4.46 h  lietard_capped  tbma_pil   c=3     n= 50 fail= 12 FER=0.240 [0.106,0.425]  active=72
+ 4.47 h  dnaf_nano       tbma_pil   c=2.75  n= 50 fail=  6 FER=0.120 [0.032,0.284]  active=71
+ 4.63 h  song_0d         iterative  c=5     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=71
+ 4.69 h  song_0d         iterative  c=4.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=70
+ 4.73 h  dnaf_illu       iterative  c=4.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=69
+ 4.80 h  song_0d         iterative  c=4.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=68
+ 4.89 h  song_0d         iterative  c=4     n= 60 fail=  1 FER=0.017 [0.000,0.117]  active=67
+ 4.92 h  dnaf_illu       iterative  c=4     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=67
+ 4.93 h  cnr             tbma_pil   c=7     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=66
+ 4.94 h  cnr             tbma_pil   c=6.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=65
+ 4.94 h  cnr             tbma_pil   c=6.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=64
+ 4.95 h  meiser_unaged   tbma       c=6     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=63
+ 4.95 h  meiser_unaged   abpoa      c=6     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=62
+ 4.95 h  cnr             tbma_pil   c=6     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=61
+ 4.95 h  cnr             tbma_pil   c=5.75  n= 60 fail=  3 FER=0.050 [0.006,0.171]  active=60
+ 4.96 h  dnaf_illu       iterative  c=3.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=60
+ 4.99 h  meiser_unaged   tbma       c=5.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=59
+ 4.99 h  meiser_unaged   abpoa      c=5.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=58
+ 4.99 h  antk_f1         tbma_pil   c=5.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=57
+ 4.99 h  cnr             tbma_pil   c=5.5   n= 60 fail= 15 FER=0.250 [0.123,0.418]  active=56
+ 4.99 h  meiser_unaged   tbma       c=5.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=55
+ 4.99 h  meiser_unaged   abpoa      c=5.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=54
+ 4.99 h  song_0d         abpoa      c=5     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=53
+ 4.99 h  organick        abpoa      c=5     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=52
+ 5.00 h  song_0d         tbma       c=5     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=51
+ 5.00 h  meiser_unaged   tbma       c=5     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=50
+ 5.00 h  antk_f1         tbma_pil   c=5     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=49
+ 5.00 h  meiser_unaged   abpoa      c=5     n= 60 fail=  1 FER=0.017 [0.000,0.117]  active=48
+ 5.00 h  antk_f1         tbma_pil   c=4.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=48
+ 5.02 h  dnaf_illu       iterative  c=3.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=47
+ 5.03 h  meiser_unaged   tbma       c=4.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=46
+ 5.03 h  song_0d         abpoa      c=4.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=45
+ 5.04 h  dnaf_illu       abpoa      c=4.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=44
+ 5.04 h  song_0d         tbma       c=4.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=43
+ 5.04 h  organick        tbma       c=4.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=42
+ 5.04 h  organick        abpoa      c=4.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=41
+ 5.05 h  meiser_unaged   tbma       c=4.5   n= 60 fail=  5 FER=0.083 [0.018,0.218]  active=40
+ 5.05 h  chandak0        tbma_pil   c=4.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=40
+ 5.05 h  antk_f1         tbma_pil   c=4.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=39
+ 5.05 h  song_0d         abpoa      c=4.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=38
+ 5.05 h  organick        abpoa      c=4.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=37
+ 5.05 h  antk_f1         tbma_pil   c=4.25  n= 60 fail=  6 FER=0.100 [0.026,0.241]  active=36
+ 5.05 h  dnaf_illu       abpoa      c=4     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=36
+ 5.05 h  song_0d         tbma       c=4.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=35
+ 5.06 h  dnaf_illu       iterative  c=3.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=34
+ 5.08 h  song_0d         tbma       c=4     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=33
+ 5.08 h  song_0d         abpoa      c=4     n= 60 fail=  1 FER=0.017 [0.000,0.117]  active=32
+ 5.09 h  dnaf_illu       tbma       c=4     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=32
+ 5.09 h  organick        tbma       c=4     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=31
+ 5.09 h  organick        abpoa      c=4     n= 60 fail=  3 FER=0.050 [0.006,0.171]  active=30
+ 5.09 h  dnaf_nano       tbma_pil   c=4     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=30
+ 5.09 h  chandak0        tbma_pil   c=4     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=29
+ 5.09 h  dnaf_illu       abpoa      c=3.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=28
+ 5.09 h  lietard_capped  tbma_pil   c=3.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=27
+ 5.09 h  organick        tbma       c=3.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=26
+ 5.09 h  chandak0        tbma_pil   c=3.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=25
+ 5.10 h  song_0d         tbma       c=3.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=24
+ 5.10 h  dnaf_illu       abpoa      c=3.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=23
+ 5.10 h  dnaf_illu       iterative  c=3     n= 60 fail=  9 FER=0.150 [0.054,0.304]  active=22
+ 5.10 h  song_0d         tbma       c=3.5   n= 60 fail=  5 FER=0.083 [0.018,0.218]  active=22
+ 5.10 h  dnaf_illu       tbma       c=3.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=22
+ 5.11 h  organick        tbma       c=3.5   n= 60 fail=  2 FER=0.033 [0.002,0.145]  active=21
+ 5.11 h  dnaf_nano       tbma_pil   c=3.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=21
+ 5.11 h  chandak0        tbma_pil   c=3.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=20
+ 5.11 h  lietard_capped  tbma_pil   c=3.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=19
+ 5.11 h  dnaf_illu       abpoa      c=3.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=18
+ 5.11 h  lietard_capped  tbma_pil   c=3.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=17
+ 5.11 h  dnaf_illu       tbma       c=3.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=16
+ 5.11 h  dnaf_nano       tbma_pil   c=3.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=15
+ 5.11 h  chandak0        tbma_pil   c=3.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=14
+ 5.12 h  dnaf_illu       tbma       c=3     n= 60 fail=  2 FER=0.033 [0.002,0.145]  active=13
+ 5.12 h  dnaf_illu       abpoa      c=3     n= 60 fail=  3 FER=0.050 [0.006,0.171]  active=13
+ 5.12 h  dnaf_nano       tbma_pil   c=3     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=13
+ 5.12 h  dnaf_nano       tbma_pil   c=2.75  n= 60 fail=  6 FER=0.100 [0.026,0.241]  active=12
+ 5.18 h  cnr             tbma_pil   c=5.75  n= 70 fail=  4 FER=0.057 [0.010,0.169]  active=12
+ 5.18 h  meiser_unaged   abpoa      c=5     n= 70 fail=  2 FER=0.029 [0.001,0.126]  active=12
+ 5.18 h  meiser_unaged   tbma       c=4.5   n= 70 fail=  7 FER=0.100 [0.030,0.227]  active=12
+ 5.18 h  antk_f1         tbma_pil   c=4.25  n= 70 fail=  6 FER=0.086 [0.023,0.209]  active=12
+ 5.18 h  song_0d         abpoa      c=4     n= 70 fail=  2 FER=0.029 [0.001,0.126]  active=12
+ 5.19 h  organick        abpoa      c=4     n= 70 fail=  3 FER=0.043 [0.005,0.148]  active=12
+ 5.22 h  song_0d         tbma       c=3.5   n= 70 fail=  9 FER=0.129 [0.046,0.264]  active=12
+ 5.23 h  organick        tbma       c=3.5   n= 70 fail=  2 FER=0.029 [0.001,0.126]  active=12
+ 5.23 h  song_0d         iterative  c=4     n= 70 fail=  1 FER=0.014 [0.000,0.101]  active=12
+ 5.23 h  dnaf_illu       iterative  c=3     n= 70 fail= 11 FER=0.157 [0.064,0.299]  active=12
+ 5.23 h  dnaf_illu       tbma       c=3     n= 70 fail=  3 FER=0.043 [0.005,0.148]  active=12
+ 5.23 h  dnaf_illu       abpoa      c=3     n= 70 fail=  5 FER=0.071 [0.016,0.189]  active=12
+ 5.24 h  dnaf_nano       tbma_pil   c=2.75  n= 70 fail=  7 FER=0.100 [0.030,0.227]  active=12
+ 5.24 h  cnr             tbma_pil   c=5.75  n= 80 fail=  4 FER=0.050 [0.009,0.149]  active=12
+ 5.24 h  meiser_unaged   abpoa      c=5     n= 80 fail=  2 FER=0.025 [0.001,0.111]  active=12
+ 5.24 h  meiser_unaged   tbma       c=4.5   n= 80 fail=  8 FER=0.100 [0.033,0.217]  active=12
+ 5.24 h  antk_f1         tbma_pil   c=4.25  n= 80 fail=  6 FER=0.075 [0.020,0.184]  active=12
+ 5.24 h  song_0d         abpoa      c=4     n= 80 fail=  2 FER=0.025 [0.001,0.111]  active=12
+ 5.24 h  organick        abpoa      c=4     n= 80 fail=  3 FER=0.037 [0.004,0.131]  active=12
+ 5.25 h  song_0d         tbma       c=3.5   n= 80 fail= 10 FER=0.125 [0.048,0.249]  active=12
+ 5.25 h  organick        tbma       c=3.5   n= 80 fail=  2 FER=0.025 [0.001,0.111]  active=12
+ 5.33 h  dnaf_illu       tbma       c=3     n= 80 fail=  3 FER=0.037 [0.004,0.131]  active=12
+ 5.34 h  dnaf_illu       abpoa      c=3     n= 80 fail=  5 FER=0.062 [0.014,0.167]  active=12
+ 5.34 h  dnaf_nano       tbma_pil   c=2.75  n= 80 fail=  8 FER=0.100 [0.033,0.217]  active=12
+ 5.35 h  cnr             tbma_pil   c=5.75  n= 90 fail=  5 FER=0.056 [0.012,0.149]  active=12
+ 5.35 h  meiser_unaged   abpoa      c=5     n= 90 fail=  3 FER=0.033 [0.004,0.117]  active=12
+ 5.35 h  meiser_unaged   tbma       c=4.5   n= 90 fail=  9 FER=0.100 [0.036,0.209]  active=12
+ 5.36 h  antk_f1         tbma_pil   c=4.25  n= 90 fail=  6 FER=0.067 [0.017,0.165]  active=12
+ 5.36 h  song_0d         iterative  c=4     n= 80 fail=  1 FER=0.013 [0.000,0.089]  active=12
+ 5.36 h  song_0d         abpoa      c=4     n= 90 fail=  3 FER=0.033 [0.004,0.117]  active=11
+ 5.36 h  organick        abpoa      c=4     n= 90 fail=  3 FER=0.033 [0.004,0.117]  active=11
+ 5.36 h  dnaf_illu       iterative  c=3     n= 80 fail= 11 FER=0.138 [0.056,0.264]  active=11
+ 5.36 h  song_0d         tbma       c=3.5   n= 90 fail= 15 FER=0.167 [0.080,0.290]  active=11
+ 5.36 h  organick        tbma       c=3.5   n= 90 fail=  2 FER=0.022 [0.001,0.099]  active=11
+ 5.37 h  dnaf_illu       tbma       c=3     n= 90 fail=  3 FER=0.033 [0.004,0.117]  active=10
+ 5.37 h  dnaf_illu       abpoa      c=3     n= 90 fail=  6 FER=0.067 [0.017,0.165]  active=10
+ 5.37 h  dnaf_nano       tbma_pil   c=2.75  n= 90 fail=  9 FER=0.100 [0.036,0.209]  active=10
+ 5.37 h  cnr             tbma_pil   c=5.75  n=100 fail=  5 FER=0.050 [0.011,0.135]  active=10
+ 5.37 h  meiser_unaged   abpoa      c=5     n=100 fail=  3 FER=0.030 [0.003,0.105]  active=10
+ 5.37 h  meiser_unaged   tbma       c=4.5   n=100 fail=  9 FER=0.090 [0.032,0.189]  active=10
+ 5.37 h  antk_f1         tbma_pil   c=4.25  n=100 fail=  7 FER=0.070 [0.021,0.163]  active=10
+ 5.37 h  song_0d         abpoa      c=4     n=100 fail=  3 FER=0.030 [0.003,0.105]  active=10
+ 5.38 h  organick        abpoa      c=4     n=100 fail=  3 FER=0.030 [0.003,0.105]  active=10
+ 5.41 h  song_0d         tbma       c=3.5   n=100 fail= 17 FER=0.170 [0.086,0.287]  active=10
+ 5.41 h  dnaf_illu       tbma       c=3     n=100 fail=  3 FER=0.030 [0.003,0.105]  active=10
+ 5.41 h  dnaf_illu       abpoa      c=3     n=100 fail=  7 FER=0.070 [0.021,0.163]  active=10
+ 5.41 h  dnaf_nano       tbma_pil   c=2.75  n=100 fail= 10 FER=0.100 [0.038,0.202]  active=10
+ 5.41 h  cnr             tbma_pil   c=5.75  n=110 fail=  6 FER=0.055 [0.014,0.136]  active=10
+ 5.41 h  meiser_unaged   abpoa      c=5     n=110 fail=  3 FER=0.027 [0.003,0.096]  active=10
+ 5.42 h  meiser_unaged   tbma       c=4.5   n=110 fail= 10 FER=0.091 [0.035,0.185]  active=9
+ 5.42 h  antk_f1         tbma_pil   c=4.25  n=110 fail=  8 FER=0.073 [0.024,0.161]  active=9
+ 5.42 h  song_0d         abpoa      c=4     n=110 fail=  3 FER=0.027 [0.003,0.096]  active=9
+ 5.42 h  organick        abpoa      c=4     n=110 fail=  3 FER=0.027 [0.003,0.096]  active=8
+ 5.42 h  dnaf_illu       iterative  c=3     n= 90 fail= 12 FER=0.133 [0.057,0.250]  active=7
+ 5.42 h  song_0d         tbma       c=3.5   n=110 fail= 19 FER=0.173 [0.091,0.284]  active=7
+ 5.42 h  dnaf_illu       tbma       c=3     n=110 fail=  3 FER=0.027 [0.003,0.096]  active=7
+ 5.43 h  dnaf_illu       abpoa      c=3     n=110 fail=  7 FER=0.064 [0.019,0.149]  active=6
+ 5.43 h  dnaf_nano       tbma_pil   c=2.75  n=110 fail= 12 FER=0.109 [0.046,0.208]  active=6
+ 5.43 h  cnr             tbma_pil   c=5.75  n=120 fail=  6 FER=0.050 [0.013,0.125]  active=6
+ 5.43 h  meiser_unaged   tbma       c=4.5   n=120 fail= 12 FER=0.100 [0.042,0.191]  active=6
+ 5.43 h  antk_f1         tbma_pil   c=4.25  n=120 fail=  9 FER=0.075 [0.027,0.159]  active=6
+ 5.46 h  song_0d         tbma       c=3.5   n=120 fail= 20 FER=0.167 [0.090,0.271]  active=6
+ 5.46 h  dnaf_illu       abpoa      c=3     n=120 fail=  7 FER=0.058 [0.017,0.137]  active=6
+ 5.46 h  dnaf_nano       tbma_pil   c=2.75  n=120 fail= 12 FER=0.100 [0.042,0.191]  active=6
+ 5.46 h  cnr             tbma_pil   c=5.75  n=130 fail=  7 FER=0.054 [0.016,0.127]  active=6
+ 5.47 h  meiser_unaged   tbma       c=4.5   n=130 fail= 14 FER=0.108 [0.049,0.196]  active=6
+ 5.47 h  antk_f1         tbma_pil   c=4.25  n=130 fail= 10 FER=0.077 [0.029,0.157]  active=6
+ 5.47 h  song_0d         tbma       c=3.5   n=130 fail= 21 FER=0.162 [0.088,0.261]  active=6
+ 5.47 h  dnaf_illu       abpoa      c=3     n=130 fail=  8 FER=0.062 [0.020,0.137]  active=6
+ 5.48 h  dnaf_nano       tbma_pil   c=2.75  n=130 fail= 14 FER=0.108 [0.049,0.196]  active=6
+ 5.48 h  dnaf_illu       iterative  c=3     n=100 fail= 13 FER=0.130 [0.058,0.239]  active=6
+ 5.48 h  cnr             tbma_pil   c=5.75  n=140 fail=  8 FER=0.057 [0.019,0.128]  active=6
+ 5.48 h  antk_f1         tbma_pil   c=4.25  n=140 fail= 10 FER=0.071 [0.027,0.147]  active=6
+ 5.48 h  meiser_unaged   tbma       c=4.5   n=140 fail= 15 FER=0.107 [0.051,0.192]  active=6
+ 5.48 h  dnaf_illu       abpoa      c=3     n=140 fail=  8 FER=0.057 [0.019,0.128]  active=6
+ 5.49 h  song_0d         tbma       c=3.5   n=140 fail= 21 FER=0.150 [0.082,0.243]  active=6
+ 5.49 h  dnaf_nano       tbma_pil   c=2.75  n=140 fail= 15 FER=0.107 [0.051,0.192]  active=6
+read deduplication: OFF
+118 coverage points, 7 still active, 8 CPU workers, budget 19.0 h
+read deduplication: OFF
+118 coverage points, 7 still active, 8 CPU workers, budget 19.0 h
+ 0.04 h  cnr             tbma_pil   c=5.75  n=150 fail=  9 FER=0.060 [0.021,0.128]  active=6
+ 0.04 h  meiser_unaged   tbma       c=4.5   n=150 fail= 16 FER=0.107 [0.052,0.188]  active=6
+ 0.04 h  antk_f1         tbma_pil   c=4.25  n=150 fail= 10 FER=0.067 [0.025,0.137]  active=6
+ 0.05 h  song_0d         tbma       c=3.5   n=150 fail= 21 FER=0.140 [0.076,0.228]  active=6
+ 0.05 h  dnaf_illu       abpoa      c=3     n=150 fail=  8 FER=0.053 [0.017,0.120]  active=6
+ 0.05 h  dnaf_nano       tbma_pil   c=2.75  n=150 fail= 15 FER=0.100 [0.047,0.180]  active=6
+ 0.05 h  cnr             tbma_pil   c=5.75  n=160 fail= 10 FER=0.062 [0.024,0.129]  active=6
+ 0.05 h  meiser_unaged   tbma       c=4.5   n=160 fail= 16 FER=0.100 [0.048,0.177]  active=6
+ 0.05 h  antk_f1         tbma_pil   c=4.25  n=160 fail= 11 FER=0.069 [0.028,0.137]  active=6
+ 0.06 h  dnaf_illu       iterative  c=3     n=110 fail= 13 FER=0.118 [0.052,0.219]  active=6
+ 0.06 h  song_0d         tbma       c=3.5   n=160 fail= 23 FER=0.144 [0.081,0.229]  active=6
+ 0.06 h  dnaf_illu       abpoa      c=3     n=160 fail= 10 FER=0.062 [0.024,0.129]  active=6
+ 0.06 h  dnaf_nano       tbma_pil   c=2.75  n=160 fail= 15 FER=0.094 [0.044,0.169]  active=6
+ 0.06 h  cnr             tbma_pil   c=5.75  n=170 fail= 11 FER=0.065 [0.026,0.129]  active=6
+ 0.06 h  meiser_unaged   tbma       c=4.5   n=170 fail= 17 FER=0.100 [0.050,0.174]  active=6
+ 0.07 h  antk_f1         tbma_pil   c=4.25  n=170 fail= 12 FER=0.071 [0.030,0.137]  active=6
+ 0.09 h  song_0d         tbma       c=3.5   n=170 fail= 25 FER=0.147 [0.085,0.230]  active=6
+ 0.10 h  dnaf_illu       abpoa      c=3     n=170 fail= 13 FER=0.076 [0.033,0.145]  active=6
+ 0.10 h  dnaf_nano       tbma_pil   c=2.75  n=170 fail= 15 FER=0.088 [0.041,0.159]  active=6
+ 0.10 h  cnr             tbma_pil   c=5.75  n=180 fail= 12 FER=0.067 [0.028,0.130]  active=6
+ 0.10 h  meiser_unaged   tbma       c=4.5   n=180 fail= 17 FER=0.094 [0.047,0.165]  active=6
+ 0.10 h  antk_f1         tbma_pil   c=4.25  n=180 fail= 12 FER=0.067 [0.028,0.130]  active=6
+ 0.11 h  song_0d         tbma       c=3.5   n=180 fail= 26 FER=0.144 [0.084,0.224]  active=6
+ 0.11 h  dnaf_illu       abpoa      c=3     n=180 fail= 16 FER=0.089 [0.043,0.158]  active=6
+ 0.12 h  dnaf_illu       iterative  c=3     n=120 fail= 13 FER=0.108 [0.048,0.202]  active=6
+ 0.12 h  dnaf_nano       tbma_pil   c=2.75  n=180 fail= 16 FER=0.089 [0.043,0.158]  active=6
+ 0.12 h  cnr             tbma_pil   c=5.75  n=190 fail= 12 FER=0.063 [0.026,0.123]  active=6
+ 0.12 h  meiser_unaged   tbma       c=4.5   n=190 fail= 18 FER=0.095 [0.048,0.163]  active=6
+ 0.12 h  antk_f1         tbma_pil   c=4.25  n=190 fail= 14 FER=0.074 [0.033,0.136]  active=6
+ 0.12 h  dnaf_illu       abpoa      c=3     n=190 fail= 16 FER=0.084 [0.041,0.150]  active=6
+ 0.13 h  song_0d         tbma       c=3.5   n=190 fail= 28 FER=0.147 [0.088,0.225]  active=6
+ 0.15 h  dnaf_nano       tbma_pil   c=2.75  n=190 fail= 17 FER=0.089 [0.044,0.156]  active=6
+ 0.15 h  cnr             tbma_pil   c=5.75  n=200 fail= 14 FER=0.070 [0.032,0.130]  active=6
+ 0.16 h  meiser_unaged   tbma       c=4.5   n=200 fail= 18 FER=0.090 [0.046,0.155]  active=6
+ 0.16 h  antk_f1         tbma_pil   c=4.25  n=200 fail= 15 FER=0.075 [0.035,0.136]  active=6
+ 0.16 h  dnaf_illu       abpoa      c=3     n=200 fail= 20 FER=0.100 [0.053,0.167]  active=6
+ 0.17 h  song_0d         tbma       c=3.5   n=200 fail= 28 FER=0.140 [0.084,0.214]  active=6
+ 0.17 h  dnaf_nano       tbma_pil   c=2.75  n=200 fail= 18 FER=0.090 [0.046,0.155]  active=6
+ 0.17 h  cnr             tbma_pil   c=5.75  n=210 fail= 15 FER=0.071 [0.033,0.130]  active=6
+ 0.17 h  antk_f1         tbma_pil   c=4.25  n=210 fail= 15 FER=0.071 [0.033,0.130]  active=6
+ 0.17 h  dnaf_illu       iterative  c=3     n=130 fail= 15 FER=0.115 [0.055,0.206]  active=6
+ 0.17 h  meiser_unaged   tbma       c=4.5   n=210 fail= 20 FER=0.095 [0.050,0.159]  active=6
+ 0.18 h  dnaf_illu       abpoa      c=3     n=210 fail= 21 FER=0.100 [0.054,0.165]  active=6
+ 0.18 h  song_0d         tbma       c=3.5   n=210 fail= 30 FER=0.143 [0.087,0.216]  active=6
+ 0.18 h  dnaf_nano       tbma_pil   c=2.75  n=210 fail= 20 FER=0.095 [0.050,0.159]  active=5
+ 0.18 h  cnr             tbma_pil   c=5.75  n=220 fail= 16 FER=0.073 [0.035,0.130]  active=5
+ 0.18 h  antk_f1         tbma_pil   c=4.25  n=220 fail= 16 FER=0.073 [0.035,0.130]  active=5
+ 0.21 h  meiser_unaged   tbma       c=4.5   n=220 fail= 20 FER=0.091 [0.048,0.152]  active=5
+ 0.21 h  dnaf_illu       abpoa      c=3     n=220 fail= 23 FER=0.105 [0.058,0.169]  active=5
+ 0.21 h  dnaf_nano       tbma_pil   c=2.75  n=220 fail= 21 FER=0.095 [0.051,0.158]  active=5
+ 0.21 h  cnr             tbma_pil   c=5.75  n=230 fail= 17 FER=0.074 [0.036,0.130]  active=5
+ 0.21 h  antk_f1         tbma_pil   c=4.25  n=230 fail= 17 FER=0.074 [0.036,0.130]  active=5
+ 0.22 h  meiser_unaged   tbma       c=4.5   n=230 fail= 21 FER=0.091 [0.049,0.151]  active=5
+ 0.22 h  dnaf_illu       abpoa      c=3     n=230 fail= 24 FER=0.104 [0.059,0.167]  active=5
+ 0.22 h  dnaf_nano       tbma_pil   c=2.75  n=230 fail= 22 FER=0.096 [0.052,0.156]  active=5
+ 0.22 h  cnr             tbma_pil   c=5.75  n=240 fail= 19 FER=0.079 [0.041,0.135]  active=5
+ 0.22 h  antk_f1         tbma_pil   c=4.25  n=240 fail= 17 FER=0.071 [0.035,0.125]  active=5
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 

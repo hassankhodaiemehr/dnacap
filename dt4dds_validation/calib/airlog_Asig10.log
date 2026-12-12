@@ -1,0 +1,10 @@
+Asig10 paper_const pi,pd,ps 0.0 0.00078 5e-05 ll -0.702 AIR1 1.9934 +- 0.0003 thmG 1.9928 UB1 1.9976 t 2
+Asig10 geom_pos_full pi,pd,ps 0.0 0.00078 5e-05 ll -0.705 AIR1 1.9933 +- 0.0003 thmG 1.9929 UB1 1.9977 t 7
+Asig10 k 1 AIR 1.9895 +- 0.0018 cons rates 0.0 0.00101 0.0 exact 0.931 t 9
+Asig10 k 2 AIR 1.9916 +- 0.0019 cons rates 0.0 0.00076 3e-05 exact 0.944 t 10
+Asig10 k 3 AIR 1.9982 +- 0.0008 cons rates 0.0 6e-05 0.0 exact 0.991 t 11
+Asig10 k 4 AIR 1.9992 +- 0.0005 cons rates 0.0 0.00021 0.0 exact 0.995 t 13
+Asig10 k 5 AIR 2.0 +- 0.0 cons rates 0.0 0.0 0.0 exact 1.0 t 14
+Asig10 k 6 AIR 2.0 +- 0.0 cons rates 0.0 0.0 0.0 exact 1.0 t 15
+Asig10 k 8 AIR 2.0 +- 0.0 cons rates 0.0 0.0 0.0 exact 1.0 t 17
+DONE Asig10 17

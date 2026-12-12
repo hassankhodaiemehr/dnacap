@@ -1,0 +1,18 @@
+C_test {'reads': 112500, 'length_accepted': 112500, 'assigned': 70295, 'strands_with_reads': 7451, 'strands': 7500}
+B_test: 520 trials to run, beta 1.0, tbma {'bb': 1.0, 'bi': 0.0, 'be': 1.0, 'bo': 1.0}
+C_test: 400 trials to run, beta 0.6, tbma {'bb': 1.0, 'bi': 0.0, 'be': 0.25, 'bo': 0.7}
+Acyc5 density 1.8 cbar 14.98 f 0.998 c_UB 2.7 c_LB 2.7 P3 [2.65, 2.9]
+B_test: 0 trials to run, beta 1.0, tbma {'bb': 1.0, 'bi': 0.0, 'be': 1.0, 'bo': 1.0}
+C_test: 0 trials to run, beta 0.6, tbma {'bb': 1.0, 'bi': 0.0, 'be': 0.25, 'bo': 0.7}
+B_test: 0 trials to run, beta 1.0, tbma {'bb': 1.0, 'bi': 0.0, 'be': 1.0, 'bo': 1.0}
+C_test: 0 trials to run, beta 0.6, tbma {'bb': 1.0, 'bi': 0.0, 'be': 0.25, 'bo': 0.7}
+Acyc5 done
+B_test: 0 trials to run, beta 1.0, tbma {'bb': 1.0, 'bi': 0.0, 'be': 1.0, 'bo': 1.0}
+C_test: 0 trials to run, beta 0.6, tbma {'bb': 1.0, 'bi': 0.0, 'be': 0.25, 'bo': 0.7}
+Acyc15 density 1.8 cbar 14.97 f 0.996 c_UB 2.65 c_LB 2.7 P3 [2.65, 2.9]
+Acyc25 density 1.8 cbar 14.96 f 0.995 c_UB 2.75 c_LB 2.8 P3 [2.75, 3.0]
+Acyc35 density 1.8 cbar 14.95 f 0.995 c_UB 2.75 c_LB 2.85 P3 [2.8, 3.05]
+Asig015 density 1.8 cbar 14.98 f 0.998 c_UB 2.45 c_LB 2.5 P3 [2.45, 2.7]
+Asig10 density 1.8 cbar 14.98 f 0.998 c_UB 6.75 c_LB 6.8 P3 [6.75, 7.0]
+Aage1 density 1.8 cbar 14.98 f 0.998 c_UB 2.75 c_LB 2.75 P3 [2.7, 2.95]
+Aage3 density 1.8 cbar 14.97 f 0.998 c_UB 3.4 c_LB 3.45 P3 [3.4, 3.65]

@@ -1,0 +1,9 @@
+C paper_const pi,pd,ps 0.01662 0.07351 0.0188 ll -46.077 AIR1 1.3209 +- 0.0029 thmG 1.258 UB1 1.6907 t 16
+C geom_pos_full pi,pd,ps 0.01643 0.07332 0.01856 ll -45.839 AIR1 1.324 +- 0.0029 thmG 1.2626 UB1 1.6944 t 60
+C k 1 AIR 1.3267 +- 0.0078 cons rates 0.0158 0.07266 0.01744 exact 0.0 t 63
+C k 2 AIR 1.3196 +- 0.0076 cons rates 0.017 0.07414 0.01897 exact 0.0 t 67
+C k 3 AIR 1.5462 +- 0.0086 cons rates 0.0046 0.04645 0.0123 exact 0.024 t 70
+C k 4 AIR 1.544 +- 0.0098 cons rates 0.00748 0.04877 0.01148 exact 0.052 t 74
+C k 5 AIR 1.6504 +- 0.0099 cons rates 0.00274 0.03424 0.01001 exact 0.08 t 77
+C k 6 AIR 1.6442 +- 0.0112 cons rates 0.00314 0.03382 0.00894 exact 0.09 t 79
+DONE C 79

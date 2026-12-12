@@ -1,0 +1,539 @@
+{
+ "song_0d|turbo": {
+  "ideal": 3.5,
+  "clustered": 3.5,
+  "points": [
+   {
+    "cov": 3.25,
+    "n": 20,
+    "fails": 9
+   },
+   {
+    "cov": 3.5,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 3.75,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 4.0,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 4.25,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 4.5,
+    "n": 60,
+    "fails": 0
+   }
+  ]
+ },
+ "song_0d|tbma": {
+  "ideal": 3.75,
+  "clustered": 3.75,
+  "points": [
+   {
+    "cov": 3.5,
+    "n": 100,
+    "fails": 19
+   },
+   {
+    "cov": 3.75,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 4.0,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 4.25,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 4.5,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 4.75,
+    "n": 60,
+    "fails": 0
+   }
+  ]
+ },
+ "organick|turbo": {
+  "ideal": 3,
+  "clustered": 3.0,
+  "points": [
+   {
+    "cov": 2.75,
+    "n": 20,
+    "fails": 13
+   },
+   {
+    "cov": 3.0,
+    "n": 90,
+    "fails": 2
+   },
+   {
+    "cov": 3.25,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 3.5,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 3.75,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 4.0,
+    "n": 60,
+    "fails": 0
+   }
+  ]
+ },
+ "organick|tbma": {
+  "ideal": 3.5,
+  "clustered": 3.75,
+  "points": [
+   {
+    "cov": 3.25,
+    "n": 20,
+    "fails": 12
+   },
+   {
+    "cov": 3.5,
+    "n": 150,
+    "fails": 16
+   },
+   {
+    "cov": 3.75,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 4.0,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 4.25,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 4.5,
+    "n": 60,
+    "fails": 0
+   }
+  ]
+ },
+ "meiser_unaged|turbo": {
+  "ideal": 3.5,
+  "clustered": 3.75,
+  "points": [
+   {
+    "cov": 3.25,
+    "n": 20,
+    "fails": 13
+   },
+   {
+    "cov": 3.5,
+    "n": 150,
+    "fails": 11
+   },
+   {
+    "cov": 3.75,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 4.0,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 4.25,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 4.5,
+    "n": 60,
+    "fails": 0
+   }
+  ]
+ },
+ "meiser_unaged|tbma": {
+  "ideal": 4.75,
+  "clustered": 5.0,
+  "points": [
+   {
+    "cov": 4.5,
+    "n": 20,
+    "fails": 9
+   },
+   {
+    "cov": 4.75,
+    "n": 150,
+    "fails": 13
+   },
+   {
+    "cov": 5.0,
+    "n": 90,
+    "fails": 2
+   },
+   {
+    "cov": 5.25,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 5.5,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 5.75,
+    "n": 60,
+    "fails": 0
+   }
+  ]
+ },
+ "cnr|turbo": {
+  "ideal": 3.5,
+  "clustered": 3.5,
+  "points": [
+   {
+    "cov": 3.25,
+    "n": 20,
+    "fails": 13
+   },
+   {
+    "cov": 3.5,
+    "n": 130,
+    "fails": 4
+   },
+   {
+    "cov": 3.75,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 4.0,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 4.25,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 4.5,
+    "n": 60,
+    "fails": 0
+   }
+  ]
+ },
+ "cnr|tbma_pil": {
+  "ideal": 6,
+  "clustered": 6.0,
+  "points": [
+   {
+    "cov": 5.75,
+    "n": 150,
+    "fails": 15
+   },
+   {
+    "cov": 6.0,
+    "n": 90,
+    "fails": 2
+   },
+   {
+    "cov": 6.25,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 6.5,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 6.75,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 7.0,
+    "n": 60,
+    "fails": 0
+   }
+  ]
+ },
+ "chandak0|turbo": {
+  "ideal": 2.75,
+  "clustered": 2.75,
+  "points": [
+   {
+    "cov": 2.5,
+    "n": 20,
+    "fails": 20
+   },
+   {
+    "cov": 2.75,
+    "n": 90,
+    "fails": 2
+   },
+   {
+    "cov": 3.0,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 3.25,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 3.5,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 3.75,
+    "n": 60,
+    "fails": 0
+   }
+  ]
+ },
+ "chandak0|tbma_pil": {
+  "ideal": 3.25,
+  "clustered": 3.5,
+  "points": [
+   {
+    "cov": 3.0,
+    "n": 20,
+    "fails": 20
+   },
+   {
+    "cov": 3.25,
+    "n": 20,
+    "fails": 13
+   },
+   {
+    "cov": 3.5,
+    "n": 80,
+    "fails": 1
+   },
+   {
+    "cov": 3.75,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 4.0,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 4.25,
+    "n": 60,
+    "fails": 0
+   }
+  ]
+ },
+ "antk_f1|turbo": {
+  "ideal": 3.5,
+  "clustered": 4.25,
+  "points": [
+   {
+    "cov": 3.25,
+    "n": 20,
+    "fails": 20
+   },
+   {
+    "cov": 3.5,
+    "n": 20,
+    "fails": 20
+   },
+   {
+    "cov": 3.75,
+    "n": 20,
+    "fails": 20
+   },
+   {
+    "cov": 4.0,
+    "n": 20,
+    "fails": 11
+   },
+   {
+    "cov": 4.25,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 4.5,
+    "n": 60,
+    "fails": 0
+   }
+  ]
+ },
+ "antk_f1|tbma_pil": {
+  "ideal": 4.5,
+  "clustered": 5.5,
+  "points": [
+   {
+    "cov": 4.25,
+    "n": 20,
+    "fails": 20
+   },
+   {
+    "cov": 4.5,
+    "n": 20,
+    "fails": 20
+   },
+   {
+    "cov": 4.75,
+    "n": 20,
+    "fails": 19
+   },
+   {
+    "cov": 5.0,
+    "n": 20,
+    "fails": 13
+   },
+   {
+    "cov": 5.25,
+    "n": 50,
+    "fails": 12
+   },
+   {
+    "cov": 5.5,
+    "n": 140,
+    "fails": 5
+   }
+  ]
+ },
+ "lietard_capped|turbo": {
+  "ideal": 2.75,
+  "clustered": 3.0,
+  "points": [
+   {
+    "cov": 2.5,
+    "n": 20,
+    "fails": 20
+   },
+   {
+    "cov": 2.75,
+    "n": 150,
+    "fails": 14
+   },
+   {
+    "cov": 3.0,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 3.25,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 3.5,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 3.75,
+    "n": 60,
+    "fails": 0
+   }
+  ]
+ },
+ "lietard_capped|tbma_pil": {
+  "ideal": 3.25,
+  "clustered": 3.5,
+  "points": [
+   {
+    "cov": 3.0,
+    "n": 20,
+    "fails": 19
+   },
+   {
+    "cov": 3.25,
+    "n": 150,
+    "fails": 23
+   },
+   {
+    "cov": 3.5,
+    "n": 60,
+    "fails": 0
+   },
+   {
+    "cov": 3.75,
+    "n": 60,
+    "fails": 0
+   }
+  ]
+ },
+ "cnr|clustering": {
+  "purity": 0.9998757471264368,
+  "recall": 0.9978497701149426,
+  "contam": 0.00012448275862068966,
+  "recall_min": 0.9943
+ },
+ "meiser_unaged|clustering": {
+  "purity": 0.9994917647058823,
+  "recall": 0.9840183529411766,
+  "contam": 0.00038847058823529416,
+  "recall_min": 0.9779
+ },
+ "antk_f1|clustering": {
+  "purity": 0.9911427659574469,
+  "recall": 0.9138682978723404,
+  "contam": 0.009494468085106384,
+  "recall_min": 0.8872
+ },
+ "song_0d|clustering": {
+  "purity": 0.9999908333333334,
+  "recall": 0.9999016666666667,
+  "contam": 8.88888888888889e-06,
+  "recall_min": 0.9992
+ },
+ "organick|clustering": {
+  "purity": 0.9978986842105262,
+  "recall": 0.9808509210526315,
+  "contam": 0.0017611842105263156,
+  "recall_min": 0.9737
+ },
+ "chandak0|clustering": {
+  "purity": 0.9994841538461537,
+  "recall": 0.9610735384615385,
+  "contam": 0.0005286153846153846,
+  "recall_min": 0.9398
+ },
+ "lietard_capped|clustering": {
+  "purity": 0.9994444285714286,
+  "recall": 0.9619641428571429,
+  "contam": 0.0005774285714285714,
+  "recall_min": 0.9459
+ },
+ "_errors": 0
+}

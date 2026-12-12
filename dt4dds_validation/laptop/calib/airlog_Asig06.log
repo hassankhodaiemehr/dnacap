@@ -1,0 +1,12 @@
+Asig06 paper_const pi,pd,ps 0.0 0.00073 4e-05 ll -0.762 AIR1 1.993 +- 0.0003 thmG 1.9933 UB1 1.9978 t 26
+Asig06 geom_pos_full pi,pd,ps 0.0 0.00073 4e-05 ll -0.769 AIR1 1.9929 +- 0.0003 thmG 1.9934 UB1 1.9977 t 66
+Asig06 k 1 AIR 1.9886 +- 0.0021 cons rates 0.0 0.00087 0.0001 exact 0.93 t 69
+Asig06 k 2 AIR 1.9885 +- 0.0019 cons rates 0.0 0.00181 2e-05 exact 0.918 t 72
+Asig06 k 3 AIR 1.9988 +- 0.0006 cons rates 0.0 7e-05 0.0 exact 0.995 t 75
+Asig06 k 4 AIR 1.9991 +- 0.0005 cons rates 0.0 5e-05 0.0 exact 0.996 t 78
+Asig06 k 5 AIR 2.0 +- 0.0 cons rates 0.0 0.0 0.0 exact 1.0 t 80
+Asig06 k 6 AIR 1.9999 +- 0.0001 cons rates 0.0 3e-05 0.0 exact 0.998 t 83
+Asig06 k 8 AIR 2.0 +- 0.0 cons rates 0.0 0.0 0.0 exact 1.0 t 85
+Asig06 k 10 AIR 2.0 +- 0.0 cons rates 0.0 0.0 0.0 exact 1.0 t 88
+Asig06 k 12 AIR 2.0 +- 0.0 cons rates 0.0 0.0 0.0 exact 1.0 t 90
+DONE Asig06 90

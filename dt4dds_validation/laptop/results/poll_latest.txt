@@ -1,0 +1,72 @@
+===DATE===
+2026-12-11T16:48:58+00:00
+---done---
+results/done_Aage1
+results/done_Aage3
+results/done_Acyc15
+results/done_Acyc25
+results/done_Acyc35
+results/done_Acyc5
+results/done_Asig015
+results/done_Asig06
+results/done_Asig10
+---trials---
+    720 results/trials_Aage1_test.jsonl
+    840 results/trials_Aage3_test.jsonl
+    840 results/trials_Acyc15_test.jsonl
+    840 results/trials_Acyc25_test.jsonl
+    840 results/trials_Acyc35_test.jsonl
+    840 results/trials_Acyc5_test.jsonl
+    840 results/trials_Asig015_test.jsonl
+    840 results/trials_Asig06_test.jsonl
+    840 results/trials_Asig10_test.jsonl
+   1560 results/trials_B_test.jsonl
+   1200 results/trials_C_test.jsonl
+  10200 total
+---nuls---
+trials_Aage1_test.jsonl nuls 0
+trials_Aage3_test.jsonl nuls 0
+trials_Acyc15_test.jsonl nuls 0
+trials_Acyc25_test.jsonl nuls 0
+trials_Acyc35_test.jsonl nuls 0
+trials_Acyc5_test.jsonl nuls 0
+trials_Asig015_test.jsonl nuls 0
+trials_Asig06_test.jsonl nuls 0
+trials_Asig10_test.jsonl nuls 0
+trials_B_test.jsonl nuls 0
+trials_C_test.jsonl nuls 0
+---tail---
+Acyc35: density 1.80 | c_UB 2.75 c_LB 2.85 P3 [2.8, 3.05] | ours c10 3.2 [3.02, 3.26] | TBMA(tbma_dd) 3.32 [3.25, 3.37] | saving 4% | checks {'P3': True, 'P4_ours': True, 'P4_tbma': True, 'P5': True} | paired {'cov': 3.5, 'ours_ok_tbma_fail': 0, 'ours_fail_tbma_ok': 0, 'n': 40, 'p_mcnemar': 1.0}
+   turbo 2.5:40/40 2.75:40/40 3:33/40 3.25:2/40 3.5:0/40 3.75:0/40 4:0/40
+   tbma 2.5:40/40 2.75:40/40 3:35/40 3.25:10/40 3.5:0/40 3.75:0/40 4:0/40
+   tbma_dd 2.5:40/40 2.75:40/40 3:36/40 3.25:10/40 3.5:0/40 3.75:0/40 4:0/40
+Asig015: density 1.80 | c_UB 2.45 c_LB 2.5 P3 [2.45, 2.7] | ours c10 2.81 [2.75, 2.87] | TBMA(tbma_dd) 2.76 [2.76, 2.77] | saving -2% | checks {'P3': False, 'P4_ours': True, 'P4_tbma': True, 'P5': False} | paired {'cov': 3.0, 'ours_ok_tbma_fail': 0, 'ours_fail_tbma_ok': 0, 'n': 40, 'p_mcnemar': 1.0}
+   turbo 2:40/40 2.25:40/40 2.5:35/40 2.75:9/40 3:0/40 3.25:0/40 3.5:0/40
+   tbma 2:40/40 2.25:40/40 2.5:40/40 2.75:15/40 3:0/40 3.25:0/40 3.5:0/40
+   tbma_dd 2:40/40 2.25:40/40 2.5:40/40 2.75:13/40 3:0/40 3.25:0/40 3.5:0/40
+Asig06: density 1.80 | c_UB 3.55 c_LB 3.55 P3 [3.5, 3.75] | ours c10 4.17 [4.09, 4.24] | TBMA(tbma) 4.31 [4.22, 4.38] | saving 3% | checks {'P3': False, 'P4_ours': True, 'P4_tbma': True, 'P5': True} | paired {'cov': 4.5, 'ours_ok_tbma_fail': 1, 'ours_fail_tbma_ok': 0, 'n': 40, 'p_mcnemar': 0.5}
+   turbo 3.25:40/40 3.5:40/40 3.75:36/40 4:14/40 4.25:3/40 4.5:0/40 4.75:0/40
+   tbma 3.25:40/40 3.5:40/40 3.75:39/40 4:26/40 4.25:7/40 4.5:1/40 4.75:0/40
+   tbma_dd 3.25:40/40 3.5:40/40 3.75:39/40 4:27/40 4.25:7/40 4.5:1/40 4.75:0/40
+Asig10: density 1.80 | c_UB 6.75 c_LB 6.8 P3 [6.75, 7.0] | ours c10 8.58 [8.31, 8.9] | TBMA(tbma) 8.66 [8.4, 9.0] | saving 1% | checks {'P3': False, 'P4_ours': True, 'P4_tbma': True, 'P5': True} | paired None
+   turbo 6.5:40/40 6.75:40/40 7:40/40 7.25:36/40 7.5:33/40 7.75:28/40 8:19/40
+   tbma 6.5:40/40 6.75:40/40 7:40/40 7.25:38/40 7.5:34/40 7.75:29/40 8:23/40
+   tbma_dd 6.5:40/40 6.75:40/40 7:40/40 7.25:38/40 7.5:35/40 7.75:33/40 8:26/40
+Aage1: density 1.80 | c_UB 2.75 c_LB 2.75 P3 [2.7, 2.95] | ours c10 3.13 [3.01, 3.19] | TBMA(tbma) 3.24 [3.16, 3.3] | saving 4% | checks {'P3': False, 'P4_ours': True, 'P4_tbma': True, 'P5': True} | paired {'cov': 3.5, 'ours_ok_tbma_fail': 0, 'ours_fail_tbma_ok': 0, 'n': 40, 'p_mcnemar': 1.0}
+   turbo 2.5:40/40 2.75:40/40 3:19/40 3.25:1/40 3.5:0/40 3.75:0/40
+   tbma 2.5:40/40 2.75:40/40 3:33/40 3.25:4/40 3.5:0/40 3.75:0/40
+   tbma_dd 2.5:40/40 2.75:40/40 3:36/40 3.25:4/40 3.5:0/40 3.75:0/40
+Aage3: density 1.80 | c_UB 3.4 c_LB 3.45 P3 [3.4, 3.65] | ours c10 4.05 [3.97, 4.12] | TBMA(tbma_dd) 4.23 [4.15, 4.31] | saving 4% | checks {'P3': False, 'P4_ours': True, 'P4_tbma': True, 'P5': True} | paired {'cov': 4.25, 'ours_ok_tbma_fail': 4, 'ours_fail_tbma_ok': 0, 'n': 40, 'p_mcnemar': 0.0625}
+   turbo 3:40/40 3.25:40/40 3.5:40/40 3.75:24/40 4:9/40 4.25:0/40 4.5:0/40
+   tbma 3:40/40 3.25:40/40 3.5:40/40 3.75:38/40 4:32/40 4.25:20/40 4.5:5/40
+   tbma_dd 3:40/40 3.25:40/40 3.5:40/40 3.75:31/40 4:18/40 4.25:4/40 4.5:0/40
+Finished. Copy the results/, calib/ folders and predictions_*.json back.
+---latest_dec---
+-rw-r--r-- 1 hassa hassa 92 Dec 11 16:24 results/dec_Aage3.log
+-rw-r--r-- 1 hassa hassa 92 Dec 11 15:56 results/dec_Aage1.log
+-rw-r--r-- 1 hassa hassa 92 Dec 11 15:14 results/dec_Asig10.log
+-rw-r--r-- 1 hassa hassa 92 Dec 11 14:59 results/dec_Asig06.log
+-rw-r--r-- 1 hassa hassa 94 Dec 11 14:49 results/dec_Asig015.log
+FILE=results/dec_Aage3.log
+Aage3_test: 280 trials to run, beta 1.0, tbma {'bb': 1.0, 'bi': 0.0, 'be': 0.25, 'bo': 1.0}
+STATUS=FINISHED

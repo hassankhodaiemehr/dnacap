@@ -1,0 +1,8 @@
+calib H2 done Sat Dec 12 01:18:03 UTC 2026
+{"setting": "H2", "density": 1.8, "fitted_pd": 0.0007618129668905079, "fitted_ps": 5.182602772421724e-05, "cal_cv": 0.9096901185732021, "in_domain": true, "M1": 5.74, "M1_PI90": [5.41, 6.1], "B1": 4.83, "B2": 4.8, "B2c": 5.89, "floor": 4.8, "sha256": "00779e50b05acd9d9794d16d333c17251e47a2f612450044e5546a6bad7157df", "frozen_utc": "2026-12-12T01:18:11.433423+00:00"}
+calib H3 done Sat Dec 12 01:19:40 UTC 2026
+{"setting": "H3", "density": 1.8, "fitted_pd": 0.0006906638890483061, "fitted_ps": 4.091960519120923e-05, "cal_cv": 0.5609356752679908, "in_domain": true, "M1": 3.5, "M1_PI90": [3.34, 3.67], "B1": 3.05, "B2": 3.0, "B2c": 3.53, "floor": 3.01, "sha256": "f77f33836571c49477c77434100915f33a143ba24543d788ae46efa811a5fb76", "frozen_utc": "2026-12-12T01:19:45.730712+00:00"}
+calib H4 done Sat Dec 12 01:21:12 UTC 2026
+{"setting": "H4", "density": 1.04, "fitted_pd": 0.07167199952707257, "fitted_ps": 0.01911030786068679, "cal_cv": 0.6177485803043853, "in_domain": false, "M1": 2.46, "M1_PI90": [2.4, 2.53], "B1": 2.26, "B2": 0.82, "B2c": 0.89, "floor": 0.97, "sha256": "b90c66266366b90e609b8bbf09969eb568162038029c07a0012d88e358a204b4", "frozen_utc": "2026-12-12T01:21:17.139993+00:00"}
+all predictions frozen Sat Dec 12 01:21:17 UTC 2026
+Terminated

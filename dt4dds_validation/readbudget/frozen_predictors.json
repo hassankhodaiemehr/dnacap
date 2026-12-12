@@ -1,0 +1,9 @@
+{"g_L": 0.0457, "g_L_sd": 0.0075, "g_L_PI90": [0.0313, 0.0602], "g_D": 0.0536, "g_D_PI90": [0.0387, 0.0685],
+ "n_dev": 10, "dev_settings": ["A", "D", "Acyc5", "Acyc15", "Acyc25", "Acyc35", "Asig015", "Asig06", "Aage1", "Aage3"],
+ "domain": {"max_fitted_del_plus_sub": 0.01, "max_cv": 1.3},
+ "held_out": {
+  "H1": {"scen": "A", "knobs": {"sigma": 0.1, "rate": 0.85, "rep": 7101}, "test_F": 20},
+  "H2": {"scen": "A", "knobs": {"sigma": 0.8, "rep": 7201}, "test_F": 20},
+  "H3": {"scen": "A", "knobs": {"sigma": 0.45, "S": 750, "rep": 7301}, "test_F": 40},
+  "H4": {"scen": "C", "knobs": {"rate": 0.65, "rep": 7401}, "test_F": 20}},
+ "tolerance_relative": 0.10}

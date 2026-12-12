@@ -1,0 +1,9 @@
+H4 paper_const pi,pd,ps 0.01602 0.07188 0.01935 ll -46.359 AIR1 1.3203 +- 0.0029 thmG 1.266 UB1 1.69 t 4
+H4 geom_pos_full pi,pd,ps 0.01585 0.07167 0.01911 ll -46.112 AIR1 1.3235 +- 0.0028 thmG 1.2706 UB1 1.6937 t 21
+H4 k 1 AIR 1.3262 +- 0.0075 cons rates 0.01552 0.07072 0.02035 exact 0.001 t 23
+H4 k 2 AIR 1.3052 +- 0.0077 cons rates 0.01821 0.07371 0.01889 exact 0.001 t 24
+H4 k 3 AIR 1.5505 +- 0.0089 cons rates 0.00462 0.04657 0.01218 exact 0.034 t 25
+H4 k 4 AIR 1.5474 +- 0.0101 cons rates 0.00642 0.04587 0.01243 exact 0.044 t 27
+H4 k 5 AIR 1.6442 +- 0.0098 cons rates 0.00285 0.03846 0.01031 exact 0.061 t 28
+H4 k 6 AIR 1.6512 +- 0.0111 cons rates 0.00332 0.03727 0.00843 exact 0.084 t 29
+DONE H4 29

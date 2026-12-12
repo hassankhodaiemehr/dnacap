@@ -1,0 +1,7 @@
+{"name": "song_0d", "best": [6, 0.3, 16], "stats": {"purity": 1.0, "recall": 1.0, "contam": 0.0, "clusters": 1411}}
+{"name": "organick", "best": [8, 0.25, 24], "stats": {"purity": 0.9983, "recall": 0.984, "contam": 0.0013, "clusters": 1454}}
+{"name": "meiser_unaged", "best": [8, 0.25, 24], "stats": {"purity": 0.9998, "recall": 0.9843, "contam": 0.0002, "clusters": 1467}}
+{"name": "cnr", "best": [6, 0.2, 24], "stats": {"purity": 1.0, "recall": 0.9991, "contam": 0.0, "clusters": 1357}}
+{"name": "chandak0", "best": [6, 0.4, 24], "stats": {"purity": 0.9993, "recall": 0.9525, "contam": 0.0005, "clusters": 1415}}
+{"name": "antk_f1", "best": [6, 0.35, 24], "stats": {"purity": 0.9987, "recall": 0.9043, "contam": 0.0012, "clusters": 1822}}
+{"name": "lietard_capped", "best": [6, 0.3, 24], "stats": {"purity": 1.0, "recall": 0.961, "contam": 0.0, "clusters": 1492}}

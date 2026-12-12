@@ -1,0 +1,25 @@
+grid 1.25,1.5,1.75,2.0,2.25,2.5,2.75,3.0,3.25
+H1_test0: 45 trials to run, beta 1.0, tbma {'be': 0.25, 'bo': 1.0}
+H1_test1: 45 trials to run, beta 1.0, tbma {'be': 0.25, 'bo': 1.0}
+H1_test2: 45 trials to run, beta 1.0, tbma {'be': 0.25, 'bo': 1.0}
+H1_test3: 45 trials to run, beta 1.0, tbma {'be': 0.25, 'bo': 1.0}
+test H1 done Sat Dec 12 01:38:14 UTC 2026
+grid 4.5,4.75,5.0,5.25,5.5,5.75,6.0,6.25,6.5,6.75,7.0,7.25
+H2_test0: 60 trials to run, beta 1.0, tbma {'be': 0.25, 'bo': 1.0}
+H2_test1: 60 trials to run, beta 1.0, tbma {'be': 0.25, 'bo': 1.0}
+H2_test2: 60 trials to run, beta 1.0, tbma {'be': 0.25, 'bo': 1.0}
+H2_test3: 60 trials to run, beta 1.0, tbma {'be': 0.25, 'bo': 1.0}
+test H2 done Sat Dec 12 01:49:43 UTC 2026
+grid 2.5,2.75,3.0,3.25,3.5,3.75,4.0,4.25,4.5,4.75
+H3_test0: 100 trials to run, beta 1.0, tbma {'be': 0.25, 'bo': 1.0}
+H3_test1: 100 trials to run, beta 1.0, tbma {'be': 0.25, 'bo': 1.0}
+H3_test2: 100 trials to run, beta 1.0, tbma {'be': 0.25, 'bo': 1.0}
+H3_test3: 100 trials to run, beta 1.0, tbma {'be': 0.25, 'bo': 1.0}
+test H3 done Sat Dec 12 01:59:42 UTC 2026
+grid 1.5,1.75,2.0,2.25,2.5,2.75,3.0,3.25,3.5,3.75
+H4_test0: 50 trials to run, beta 0.6, tbma {'be': 0.25, 'bo': 1.0}
+H4_test1: 50 trials to run, beta 0.6, tbma {'be': 0.25, 'bo': 1.0}
+H4_test2: 50 trials to run, beta 0.6, tbma {'be': 0.25, 'bo': 1.0}
+H4_test3: 50 trials to run, beta 0.6, tbma {'be': 0.25, 'bo': 1.0}
+test H4 done Sat Dec 12 03:17:42 UTC 2026
+ALL DONE Sat Dec 12 03:17:42 UTC 2026

@@ -1,0 +1,505 @@
+read deduplication: ON
+82 coverage points, 82 still active, 2 CPU workers, budget 12.0 h
+ 0.01 h  cnr             tbma_pil   c=7     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.01 h  cnr             tbma_pil   c=6.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.02 h  cnr             tbma_pil   c=6.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.02 h  cnr             tbma_pil   c=6.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.03 h  cnr             tbma_pil   c=6     n= 10 fail=  1 FER=0.100 [0.001,0.544]  active=81
+ 0.03 h  meiser_unaged   tbma       c=5.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.04 h  cnr             tbma_pil   c=5.75  n= 10 fail=  3 FER=0.300 [0.037,0.735]  active=81
+ 0.04 h  meiser_unaged   tbma       c=5.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.05 h  antk_f1         tbma_pil   c=5.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.05 h  meiser_unaged   tbma       c=5.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.05 h  antk_f1         tbma_pil   c=5.25  n= 10 fail=  3 FER=0.300 [0.037,0.735]  active=81
+ 0.06 h  meiser_unaged   tbma       c=5     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.06 h  antk_f1         tbma_pil   c=5     n= 10 fail=  6 FER=0.600 [0.191,0.923]  active=81
+ 0.07 h  song_0d         tbma       c=4.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.07 h  meiser_unaged   tbma       c=4.75  n= 10 fail=  1 FER=0.100 [0.001,0.544]  active=81
+ 0.08 h  antk_f1         tbma_pil   c=4.75  n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=81
+ 0.08 h  song_0d         turbo      c=4.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.09 h  song_0d         tbma       c=4.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.09 h  organick        tbma       c=4.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.10 h  meiser_unaged   turbo      c=4.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.11 h  meiser_unaged   tbma       c=4.5   n= 10 fail=  3 FER=0.300 [0.037,0.735]  active=81
+ 0.12 h  cnr             turbo      c=4.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.12 h  antk_f1         turbo      c=4.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.12 h  antk_f1         tbma_pil   c=4.5   n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=81
+ 0.13 h  song_0d         turbo      c=4.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.13 h  song_0d         tbma       c=4.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.14 h  organick        tbma       c=4.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.15 h  meiser_unaged   turbo      c=4.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.16 h  cnr             turbo      c=4.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.16 h  chandak0        tbma_pil   c=4.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.17 h  antk_f1         turbo      c=4.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.17 h  antk_f1         tbma_pil   c=4.25  n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=81
+ 0.18 h  song_0d         turbo      c=4     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.19 h  song_0d         tbma       c=4     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.19 h  organick        turbo      c=4     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.19 h  organick        tbma       c=4     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.21 h  meiser_unaged   turbo      c=4     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.22 h  cnr             turbo      c=4     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.22 h  chandak0        tbma_pil   c=4     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.23 h  antk_f1         turbo      c=4     n= 10 fail=  5 FER=0.500 [0.128,0.872]  active=81
+ 0.23 h  song_0d         turbo      c=3.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.24 h  song_0d         tbma       c=3.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.25 h  organick        turbo      c=3.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.25 h  organick        tbma       c=3.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.26 h  meiser_unaged   turbo      c=3.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.27 h  cnr             turbo      c=3.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.28 h  chandak0        turbo      c=3.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.28 h  chandak0        tbma_pil   c=3.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.29 h  antk_f1         turbo      c=3.75  n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=81
+ 0.29 h  lietard_capped  turbo      c=3.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.29 h  lietard_capped  tbma_pil   c=3.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.30 h  song_0d         turbo      c=3.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.31 h  song_0d         tbma       c=3.5   n= 10 fail=  1 FER=0.100 [0.001,0.544]  active=81
+ 0.32 h  organick        turbo      c=3.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.33 h  organick        tbma       c=3.5   n= 10 fail=  2 FER=0.200 [0.011,0.648]  active=81
+ 0.34 h  meiser_unaged   turbo      c=3.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.35 h  cnr             turbo      c=3.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.36 h  chandak0        turbo      c=3.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.37 h  chandak0        tbma_pil   c=3.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.38 h  antk_f1         turbo      c=3.5   n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=81
+ 0.38 h  lietard_capped  turbo      c=3.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.38 h  lietard_capped  tbma_pil   c=3.5   n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.41 h  song_0d         turbo      c=3.25  n= 10 fail=  5 FER=0.500 [0.128,0.872]  active=81
+ 0.42 h  organick        turbo      c=3.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.42 h  organick        tbma       c=3.25  n= 10 fail=  7 FER=0.700 [0.265,0.963]  active=81
+ 0.44 h  meiser_unaged   turbo      c=3.25  n= 10 fail=  4 FER=0.400 [0.077,0.809]  active=81
+ 0.46 h  cnr             turbo      c=3.25  n= 10 fail=  5 FER=0.500 [0.128,0.872]  active=81
+ 0.47 h  chandak0        turbo      c=3.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.48 h  chandak0        tbma_pil   c=3.25  n= 10 fail=  6 FER=0.600 [0.191,0.923]  active=81
+ 0.49 h  antk_f1         turbo      c=3.25  n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=81
+ 0.49 h  lietard_capped  turbo      c=3.25  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.49 h  lietard_capped  tbma_pil   c=3.25  n= 10 fail=  3 FER=0.300 [0.037,0.735]  active=81
+ 0.50 h  organick        turbo      c=3     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.51 h  chandak0        turbo      c=3     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.52 h  chandak0        tbma_pil   c=3     n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=81
+ 0.52 h  lietard_capped  turbo      c=3     n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.52 h  lietard_capped  tbma_pil   c=3     n= 10 fail=  9 FER=0.900 [0.456,0.999]  active=81
+ 0.55 h  organick        turbo      c=2.75  n= 10 fail=  7 FER=0.700 [0.265,0.963]  active=81
+ 0.56 h  chandak0        turbo      c=2.75  n= 10 fail=  0 FER=0.000 [0.000,0.411]  active=81
+ 0.56 h  lietard_capped  turbo      c=2.75  n= 10 fail=  2 FER=0.200 [0.011,0.648]  active=81
+ 0.58 h  chandak0        turbo      c=2.5   n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=81
+ 0.59 h  lietard_capped  turbo      c=2.5   n= 10 fail= 10 FER=1.000 [0.589,1.000]  active=81
+ 0.59 h  cnr             tbma_pil   c=7     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=81
+ 0.60 h  cnr             tbma_pil   c=6.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=81
+ 0.60 h  cnr             tbma_pil   c=6.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=81
+ 0.61 h  cnr             tbma_pil   c=6.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=81
+ 0.61 h  cnr             tbma_pil   c=6     n= 20 fail=  1 FER=0.050 [0.000,0.317]  active=81
+ 0.62 h  meiser_unaged   tbma       c=5.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=81
+ 0.62 h  cnr             tbma_pil   c=5.75  n= 20 fail=  3 FER=0.150 [0.018,0.449]  active=81
+ 0.63 h  meiser_unaged   tbma       c=5.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=81
+ 0.63 h  antk_f1         tbma_pil   c=5.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=81
+ 0.64 h  meiser_unaged   tbma       c=5.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=81
+ 0.64 h  antk_f1         tbma_pil   c=5.25  n= 20 fail=  6 FER=0.300 [0.085,0.610]  active=81
+ 0.65 h  meiser_unaged   tbma       c=5     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=81
+ 0.65 h  antk_f1         tbma_pil   c=5     n= 20 fail= 13 FER=0.650 [0.343,0.886]  active=81
+ 0.65 h  song_0d         tbma       c=4.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=80
+ 0.66 h  meiser_unaged   tbma       c=4.75  n= 20 fail=  1 FER=0.050 [0.000,0.317]  active=80
+ 0.66 h  antk_f1         tbma_pil   c=4.75  n= 20 fail= 19 FER=0.950 [0.683,1.000]  active=80
+ 0.67 h  song_0d         turbo      c=4.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=79
+ 0.67 h  song_0d         tbma       c=4.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=79
+ 0.68 h  organick        tbma       c=4.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=79
+ 0.69 h  meiser_unaged   turbo      c=4.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=79
+ 0.70 h  meiser_unaged   tbma       c=4.5   n= 20 fail=  9 FER=0.450 [0.181,0.743]  active=79
+ 0.71 h  cnr             turbo      c=4.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=78
+ 0.71 h  antk_f1         turbo      c=4.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=78
+ 0.71 h  antk_f1         tbma_pil   c=4.5   n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=78
+ 0.72 h  song_0d         turbo      c=4.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=77
+ 0.72 h  song_0d         tbma       c=4.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=77
+ 0.73 h  organick        tbma       c=4.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=77
+ 0.74 h  meiser_unaged   turbo      c=4.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=77
+ 0.75 h  cnr             turbo      c=4.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=77
+ 0.76 h  chandak0        tbma_pil   c=4.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=77
+ 0.76 h  antk_f1         turbo      c=4.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=77
+ 0.77 h  antk_f1         tbma_pil   c=4.25  n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=77
+ 0.77 h  song_0d         turbo      c=4     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=76
+ 0.78 h  song_0d         tbma       c=4     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=76
+ 0.78 h  organick        turbo      c=4     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=76
+ 0.79 h  organick        tbma       c=4     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=76
+ 0.80 h  meiser_unaged   turbo      c=4     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=76
+ 0.81 h  cnr             turbo      c=4     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=76
+ 0.81 h  chandak0        tbma_pil   c=4     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=76
+ 0.82 h  antk_f1         turbo      c=4     n= 20 fail= 11 FER=0.550 [0.257,0.819]  active=76
+ 0.83 h  song_0d         turbo      c=3.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=75
+ 0.83 h  song_0d         tbma       c=3.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=75
+ 0.84 h  organick        turbo      c=3.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=75
+ 0.84 h  organick        tbma       c=3.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=75
+ 0.86 h  meiser_unaged   turbo      c=3.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=75
+ 0.87 h  cnr             turbo      c=3.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=75
+ 0.87 h  chandak0        turbo      c=3.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=75
+ 0.88 h  chandak0        tbma_pil   c=3.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=75
+ 0.89 h  antk_f1         turbo      c=3.75  n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=75
+ 0.89 h  lietard_capped  turbo      c=3.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=74
+ 0.89 h  lietard_capped  tbma_pil   c=3.75  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=74
+ 0.90 h  song_0d         turbo      c=3.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=74
+ 0.91 h  song_0d         tbma       c=3.5   n= 20 fail=  5 FER=0.250 [0.058,0.560]  active=74
+ 0.92 h  organick        turbo      c=3.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=74
+ 0.93 h  organick        tbma       c=3.5   n= 20 fail=  3 FER=0.150 [0.018,0.449]  active=74
+ 0.95 h  meiser_unaged   turbo      c=3.5   n= 20 fail=  2 FER=0.100 [0.005,0.387]  active=74
+ 0.96 h  cnr             turbo      c=3.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=74
+ 0.97 h  chandak0        turbo      c=3.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=74
+ 0.98 h  chandak0        tbma_pil   c=3.5   n= 20 fail=  1 FER=0.050 [0.000,0.317]  active=74
+ 0.98 h  antk_f1         turbo      c=3.5   n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=74
+ 0.99 h  lietard_capped  turbo      c=3.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=73
+ 0.99 h  lietard_capped  tbma_pil   c=3.5   n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=73
+ 1.02 h  song_0d         turbo      c=3.25  n= 20 fail=  9 FER=0.450 [0.181,0.743]  active=73
+ 1.03 h  organick        turbo      c=3.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=72
+ 1.04 h  organick        tbma       c=3.25  n= 20 fail= 12 FER=0.600 [0.299,0.854]  active=72
+ 1.06 h  meiser_unaged   turbo      c=3.25  n= 20 fail= 13 FER=0.650 [0.343,0.886]  active=71
+ 1.08 h  cnr             turbo      c=3.25  n= 20 fail= 13 FER=0.650 [0.343,0.886]  active=70
+ 1.09 h  chandak0        turbo      c=3.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=69
+ 1.09 h  chandak0        tbma_pil   c=3.25  n= 20 fail= 13 FER=0.650 [0.343,0.886]  active=69
+ 1.10 h  antk_f1         turbo      c=3.25  n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=68
+ 1.11 h  lietard_capped  turbo      c=3.25  n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=67
+ 1.11 h  lietard_capped  tbma_pil   c=3.25  n= 20 fail=  5 FER=0.250 [0.058,0.560]  active=67
+ 1.12 h  organick        turbo      c=3     n= 20 fail=  1 FER=0.050 [0.000,0.317]  active=67
+ 1.13 h  chandak0        turbo      c=3     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=67
+ 1.13 h  chandak0        tbma_pil   c=3     n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=67
+ 1.14 h  lietard_capped  turbo      c=3     n= 20 fail=  0 FER=0.000 [0.000,0.233]  active=66
+ 1.14 h  lietard_capped  tbma_pil   c=3     n= 20 fail= 19 FER=0.950 [0.683,1.000]  active=66
+ 1.16 h  organick        turbo      c=2.75  n= 20 fail= 13 FER=0.650 [0.343,0.886]  active=65
+ 1.18 h  chandak0        turbo      c=2.75  n= 20 fail=  1 FER=0.050 [0.000,0.317]  active=64
+ 1.18 h  lietard_capped  turbo      c=2.75  n= 20 fail=  2 FER=0.100 [0.005,0.387]  active=64
+ 1.20 h  chandak0        turbo      c=2.5   n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=64
+ 1.20 h  lietard_capped  turbo      c=2.5   n= 20 fail= 20 FER=1.000 [0.767,1.000]  active=63
+ 1.21 h  cnr             tbma_pil   c=7     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.22 h  cnr             tbma_pil   c=6.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.22 h  cnr             tbma_pil   c=6.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.23 h  cnr             tbma_pil   c=6.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.23 h  cnr             tbma_pil   c=6     n= 30 fail=  1 FER=0.033 [0.000,0.223]  active=62
+ 1.24 h  meiser_unaged   tbma       c=5.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.25 h  cnr             tbma_pil   c=5.75  n= 30 fail=  4 FER=0.133 [0.023,0.363]  active=62
+ 1.25 h  meiser_unaged   tbma       c=5.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.26 h  antk_f1         tbma_pil   c=5.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.26 h  meiser_unaged   tbma       c=5.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.26 h  antk_f1         tbma_pil   c=5.25  n= 30 fail=  7 FER=0.233 [0.073,0.480]  active=62
+ 1.27 h  meiser_unaged   tbma       c=5     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.27 h  song_0d         tbma       c=4.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.28 h  meiser_unaged   tbma       c=4.75  n= 30 fail=  1 FER=0.033 [0.000,0.223]  active=62
+ 1.29 h  song_0d         turbo      c=4.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.29 h  song_0d         tbma       c=4.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.30 h  organick        tbma       c=4.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.31 h  meiser_unaged   turbo      c=4.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.31 h  cnr             turbo      c=4.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.32 h  antk_f1         turbo      c=4.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.33 h  song_0d         turbo      c=4.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.33 h  song_0d         tbma       c=4.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.34 h  organick        tbma       c=4.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.35 h  meiser_unaged   turbo      c=4.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.36 h  cnr             turbo      c=4.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.36 h  chandak0        tbma_pil   c=4.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.37 h  antk_f1         turbo      c=4.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.37 h  song_0d         turbo      c=4     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.38 h  song_0d         tbma       c=4     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.38 h  organick        turbo      c=4     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.39 h  organick        tbma       c=4     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.40 h  meiser_unaged   turbo      c=4     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.41 h  cnr             turbo      c=4     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.41 h  chandak0        tbma_pil   c=4     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.42 h  song_0d         turbo      c=3.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.42 h  song_0d         tbma       c=3.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.43 h  organick        turbo      c=3.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.43 h  organick        tbma       c=3.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.45 h  meiser_unaged   turbo      c=3.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.46 h  cnr             turbo      c=3.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.46 h  chandak0        turbo      c=3.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.47 h  chandak0        tbma_pil   c=3.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.47 h  lietard_capped  turbo      c=3.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.47 h  lietard_capped  tbma_pil   c=3.75  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.48 h  song_0d         turbo      c=3.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.48 h  song_0d         tbma       c=3.5   n= 30 fail=  5 FER=0.167 [0.038,0.404]  active=62
+ 1.49 h  organick        turbo      c=3.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.50 h  organick        tbma       c=3.5   n= 30 fail=  3 FER=0.100 [0.012,0.320]  active=62
+ 1.52 h  meiser_unaged   turbo      c=3.5   n= 30 fail=  4 FER=0.133 [0.023,0.363]  active=62
+ 1.53 h  cnr             turbo      c=3.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.54 h  chandak0        turbo      c=3.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.54 h  chandak0        tbma_pil   c=3.5   n= 30 fail=  1 FER=0.033 [0.000,0.223]  active=62
+ 1.54 h  lietard_capped  turbo      c=3.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.55 h  lietard_capped  tbma_pil   c=3.5   n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.56 h  organick        turbo      c=3.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.56 h  chandak0        turbo      c=3.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.57 h  lietard_capped  turbo      c=3.25  n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.57 h  lietard_capped  tbma_pil   c=3.25  n= 30 fail=  6 FER=0.200 [0.054,0.443]  active=62
+ 1.58 h  organick        turbo      c=3     n= 30 fail=  1 FER=0.033 [0.000,0.223]  active=62
+ 1.59 h  chandak0        turbo      c=3     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.59 h  lietard_capped  turbo      c=3     n= 30 fail=  0 FER=0.000 [0.000,0.162]  active=62
+ 1.61 h  chandak0        turbo      c=2.75  n= 30 fail=  1 FER=0.033 [0.000,0.223]  active=62
+ 1.61 h  lietard_capped  turbo      c=2.75  n= 30 fail=  3 FER=0.100 [0.012,0.320]  active=62
+ 1.62 h  cnr             tbma_pil   c=7     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.62 h  cnr             tbma_pil   c=6.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.63 h  cnr             tbma_pil   c=6.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.63 h  cnr             tbma_pil   c=6.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.64 h  cnr             tbma_pil   c=6     n= 40 fail=  1 FER=0.025 [0.000,0.172]  active=62
+ 1.65 h  meiser_unaged   tbma       c=5.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.65 h  cnr             tbma_pil   c=5.75  n= 40 fail=  4 FER=0.100 [0.017,0.283]  active=62
+ 1.66 h  meiser_unaged   tbma       c=5.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.66 h  antk_f1         tbma_pil   c=5.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.66 h  meiser_unaged   tbma       c=5.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.67 h  antk_f1         tbma_pil   c=5.25  n= 40 fail=  9 FER=0.225 [0.084,0.434]  active=62
+ 1.67 h  meiser_unaged   tbma       c=5     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.68 h  song_0d         tbma       c=4.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.68 h  meiser_unaged   tbma       c=4.75  n= 40 fail=  1 FER=0.025 [0.000,0.172]  active=62
+ 1.69 h  song_0d         turbo      c=4.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.69 h  song_0d         tbma       c=4.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.70 h  organick        tbma       c=4.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.70 h  meiser_unaged   turbo      c=4.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.71 h  cnr             turbo      c=4.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.72 h  antk_f1         turbo      c=4.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.72 h  song_0d         turbo      c=4.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.73 h  song_0d         tbma       c=4.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.73 h  organick        tbma       c=4.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.74 h  meiser_unaged   turbo      c=4.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.75 h  cnr             turbo      c=4.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.76 h  chandak0        tbma_pil   c=4.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.76 h  antk_f1         turbo      c=4.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.77 h  song_0d         turbo      c=4     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.77 h  song_0d         tbma       c=4     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.78 h  organick        turbo      c=4     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.78 h  organick        tbma       c=4     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.79 h  meiser_unaged   turbo      c=4     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.80 h  cnr             turbo      c=4     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.81 h  chandak0        tbma_pil   c=4     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.81 h  song_0d         turbo      c=3.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.82 h  song_0d         tbma       c=3.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.83 h  organick        turbo      c=3.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.83 h  organick        tbma       c=3.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.84 h  meiser_unaged   turbo      c=3.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.85 h  cnr             turbo      c=3.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.86 h  chandak0        turbo      c=3.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.86 h  chandak0        tbma_pil   c=3.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.86 h  lietard_capped  turbo      c=3.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.87 h  lietard_capped  tbma_pil   c=3.75  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.87 h  song_0d         turbo      c=3.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.88 h  song_0d         tbma       c=3.5   n= 40 fail=  5 FER=0.125 [0.028,0.315]  active=62
+ 1.89 h  organick        turbo      c=3.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.90 h  organick        tbma       c=3.5   n= 40 fail=  3 FER=0.075 [0.009,0.248]  active=62
+ 1.91 h  meiser_unaged   turbo      c=3.5   n= 40 fail=  5 FER=0.125 [0.028,0.315]  active=62
+ 1.93 h  cnr             turbo      c=3.5   n= 40 fail=  1 FER=0.025 [0.000,0.172]  active=62
+ 1.93 h  chandak0        turbo      c=3.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.94 h  chandak0        tbma_pil   c=3.5   n= 40 fail=  1 FER=0.025 [0.000,0.172]  active=62
+ 1.94 h  lietard_capped  turbo      c=3.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.94 h  lietard_capped  tbma_pil   c=3.5   n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.95 h  organick        turbo      c=3.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.96 h  chandak0        turbo      c=3.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.96 h  lietard_capped  turbo      c=3.25  n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.97 h  lietard_capped  tbma_pil   c=3.25  n= 40 fail=  8 FER=0.200 [0.068,0.405]  active=62
+ 1.98 h  organick        turbo      c=3     n= 40 fail=  1 FER=0.025 [0.000,0.172]  active=62
+ 1.98 h  chandak0        turbo      c=3     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 1.99 h  lietard_capped  turbo      c=3     n= 40 fail=  0 FER=0.000 [0.000,0.124]  active=62
+ 2.00 h  chandak0        turbo      c=2.75  n= 40 fail=  2 FER=0.050 [0.003,0.212]  active=62
+ 2.01 h  lietard_capped  turbo      c=2.75  n= 40 fail=  5 FER=0.125 [0.028,0.315]  active=62
+ 2.01 h  cnr             tbma_pil   c=7     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=62
+ 2.02 h  cnr             tbma_pil   c=6.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=62
+ 2.02 h  cnr             tbma_pil   c=6.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=62
+ 2.03 h  cnr             tbma_pil   c=6.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=62
+ 2.04 h  cnr             tbma_pil   c=6     n= 50 fail=  2 FER=0.040 [0.002,0.173]  active=62
+ 2.04 h  meiser_unaged   tbma       c=5.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=62
+ 2.05 h  cnr             tbma_pil   c=5.75  n= 50 fail=  6 FER=0.120 [0.032,0.284]  active=62
+ 2.05 h  meiser_unaged   tbma       c=5.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=62
+ 2.06 h  antk_f1         tbma_pil   c=5.5   n= 50 fail=  2 FER=0.040 [0.002,0.173]  active=62
+ 2.06 h  meiser_unaged   tbma       c=5.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=62
+ 2.06 h  antk_f1         tbma_pil   c=5.25  n= 50 fail= 12 FER=0.240 [0.106,0.425]  active=62
+ 2.07 h  meiser_unaged   tbma       c=5     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.08 h  song_0d         tbma       c=4.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.08 h  meiser_unaged   tbma       c=4.75  n= 50 fail=  1 FER=0.020 [0.000,0.139]  active=61
+ 2.09 h  song_0d         turbo      c=4.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.09 h  song_0d         tbma       c=4.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.10 h  organick        tbma       c=4.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.10 h  meiser_unaged   turbo      c=4.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.11 h  cnr             turbo      c=4.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.12 h  antk_f1         turbo      c=4.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.12 h  song_0d         turbo      c=4.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.13 h  song_0d         tbma       c=4.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.13 h  organick        tbma       c=4.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.14 h  meiser_unaged   turbo      c=4.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.15 h  cnr             turbo      c=4.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.16 h  chandak0        tbma_pil   c=4.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.16 h  antk_f1         turbo      c=4.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.17 h  song_0d         turbo      c=4     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.17 h  song_0d         tbma       c=4     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.18 h  organick        turbo      c=4     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.18 h  organick        tbma       c=4     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.19 h  meiser_unaged   turbo      c=4     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.21 h  cnr             turbo      c=4     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.21 h  chandak0        tbma_pil   c=4     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.21 h  song_0d         turbo      c=3.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.22 h  song_0d         tbma       c=3.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.23 h  organick        turbo      c=3.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.23 h  organick        tbma       c=3.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.24 h  meiser_unaged   turbo      c=3.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.25 h  cnr             turbo      c=3.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.26 h  chandak0        turbo      c=3.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.26 h  chandak0        tbma_pil   c=3.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.27 h  lietard_capped  turbo      c=3.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.27 h  lietard_capped  tbma_pil   c=3.75  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.27 h  song_0d         turbo      c=3.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.28 h  song_0d         tbma       c=3.5   n= 50 fail=  6 FER=0.120 [0.032,0.284]  active=61
+ 2.29 h  organick        turbo      c=3.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.30 h  organick        tbma       c=3.5   n= 50 fail=  4 FER=0.080 [0.014,0.231]  active=61
+ 2.31 h  meiser_unaged   turbo      c=3.5   n= 50 fail=  5 FER=0.100 [0.022,0.258]  active=61
+ 2.33 h  cnr             turbo      c=3.5   n= 50 fail=  3 FER=0.060 [0.007,0.203]  active=61
+ 2.34 h  chandak0        turbo      c=3.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.34 h  chandak0        tbma_pil   c=3.5   n= 50 fail=  1 FER=0.020 [0.000,0.139]  active=61
+ 2.34 h  lietard_capped  turbo      c=3.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.35 h  lietard_capped  tbma_pil   c=3.5   n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.36 h  organick        turbo      c=3.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.37 h  chandak0        turbo      c=3.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.37 h  lietard_capped  turbo      c=3.25  n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.37 h  lietard_capped  tbma_pil   c=3.25  n= 50 fail=  9 FER=0.180 [0.066,0.357]  active=61
+ 2.38 h  organick        turbo      c=3     n= 50 fail=  1 FER=0.020 [0.000,0.139]  active=61
+ 2.39 h  chandak0        turbo      c=3     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.40 h  lietard_capped  turbo      c=3     n= 50 fail=  0 FER=0.000 [0.000,0.101]  active=61
+ 2.41 h  chandak0        turbo      c=2.75  n= 50 fail=  2 FER=0.040 [0.002,0.173]  active=61
+ 2.41 h  lietard_capped  turbo      c=2.75  n= 50 fail=  7 FER=0.140 [0.042,0.309]  active=61
+ 2.42 h  cnr             tbma_pil   c=7     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=61
+ 2.43 h  cnr             tbma_pil   c=6.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=60
+ 2.43 h  cnr             tbma_pil   c=6.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=59
+ 2.44 h  cnr             tbma_pil   c=6.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=58
+ 2.44 h  cnr             tbma_pil   c=6     n= 60 fail=  2 FER=0.033 [0.002,0.145]  active=57
+ 2.45 h  meiser_unaged   tbma       c=5.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=57
+ 2.45 h  cnr             tbma_pil   c=5.75  n= 60 fail=  7 FER=0.117 [0.035,0.262]  active=56
+ 2.46 h  meiser_unaged   tbma       c=5.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=56
+ 2.46 h  antk_f1         tbma_pil   c=5.5   n= 60 fail=  2 FER=0.033 [0.002,0.145]  active=55
+ 2.46 h  meiser_unaged   tbma       c=5.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=55
+ 2.47 h  meiser_unaged   tbma       c=5     n= 60 fail=  1 FER=0.017 [0.000,0.117]  active=54
+ 2.47 h  song_0d         tbma       c=4.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=54
+ 2.48 h  meiser_unaged   tbma       c=4.75  n= 60 fail=  2 FER=0.033 [0.002,0.145]  active=53
+ 2.49 h  song_0d         turbo      c=4.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=53
+ 2.49 h  song_0d         tbma       c=4.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=52
+ 2.49 h  organick        tbma       c=4.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=51
+ 2.50 h  meiser_unaged   turbo      c=4.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=50
+ 2.51 h  cnr             turbo      c=4.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=49
+ 2.52 h  antk_f1         turbo      c=4.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=48
+ 2.52 h  song_0d         turbo      c=4.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=47
+ 2.53 h  song_0d         tbma       c=4.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=46
+ 2.53 h  organick        tbma       c=4.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=45
+ 2.54 h  meiser_unaged   turbo      c=4.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=44
+ 2.55 h  cnr             turbo      c=4.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=43
+ 2.56 h  chandak0        tbma_pil   c=4.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=42
+ 2.56 h  antk_f1         turbo      c=4.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=41
+ 2.57 h  song_0d         turbo      c=4     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=40
+ 2.58 h  song_0d         tbma       c=4     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=39
+ 2.58 h  organick        turbo      c=4     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=38
+ 2.58 h  organick        tbma       c=4     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=37
+ 2.60 h  meiser_unaged   turbo      c=4     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=36
+ 2.61 h  cnr             turbo      c=4     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=35
+ 2.61 h  chandak0        tbma_pil   c=4     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=34
+ 2.62 h  song_0d         turbo      c=3.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=33
+ 2.62 h  song_0d         tbma       c=3.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=32
+ 2.63 h  organick        turbo      c=3.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=31
+ 2.63 h  organick        tbma       c=3.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=30
+ 2.64 h  meiser_unaged   turbo      c=3.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=29
+ 2.66 h  cnr             turbo      c=3.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=28
+ 2.66 h  chandak0        turbo      c=3.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=27
+ 2.67 h  chandak0        tbma_pil   c=3.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=26
+ 2.67 h  lietard_capped  turbo      c=3.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=25
+ 2.67 h  lietard_capped  tbma_pil   c=3.75  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=24
+ 2.68 h  song_0d         turbo      c=3.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=23
+ 2.69 h  song_0d         tbma       c=3.5   n= 60 fail=  8 FER=0.133 [0.045,0.283]  active=22
+ 2.70 h  organick        turbo      c=3.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=22
+ 2.70 h  organick        tbma       c=3.5   n= 60 fail=  5 FER=0.083 [0.018,0.218]  active=21
+ 2.72 h  meiser_unaged   turbo      c=3.5   n= 60 fail=  5 FER=0.083 [0.018,0.218]  active=21
+ 2.73 h  cnr             turbo      c=3.5   n= 60 fail=  3 FER=0.050 [0.006,0.171]  active=21
+ 2.74 h  chandak0        turbo      c=3.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=21
+ 2.75 h  chandak0        tbma_pil   c=3.5   n= 60 fail=  1 FER=0.017 [0.000,0.117]  active=20
+ 2.75 h  lietard_capped  turbo      c=3.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=20
+ 2.75 h  lietard_capped  tbma_pil   c=3.5   n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=19
+ 2.76 h  organick        turbo      c=3.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=18
+ 2.77 h  chandak0        turbo      c=3.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=17
+ 2.77 h  lietard_capped  turbo      c=3.25  n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=16
+ 2.78 h  lietard_capped  tbma_pil   c=3.25  n= 60 fail= 10 FER=0.167 [0.065,0.324]  active=15
+ 2.79 h  organick        turbo      c=3     n= 60 fail=  1 FER=0.017 [0.000,0.117]  active=15
+ 2.80 h  chandak0        turbo      c=3     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=15
+ 2.80 h  lietard_capped  turbo      c=3     n= 60 fail=  0 FER=0.000 [0.000,0.085]  active=14
+ 2.81 h  chandak0        turbo      c=2.75  n= 60 fail=  2 FER=0.033 [0.002,0.145]  active=13
+ 2.82 h  lietard_capped  turbo      c=2.75  n= 60 fail=  7 FER=0.117 [0.035,0.262]  active=13
+ 2.82 h  cnr             tbma_pil   c=6     n= 70 fail=  2 FER=0.029 [0.001,0.126]  active=13
+ 2.83 h  cnr             tbma_pil   c=5.75  n= 70 fail=  9 FER=0.129 [0.046,0.264]  active=13
+ 2.83 h  antk_f1         tbma_pil   c=5.5   n= 70 fail=  2 FER=0.029 [0.001,0.126]  active=13
+ 2.84 h  meiser_unaged   tbma       c=5     n= 70 fail=  1 FER=0.014 [0.000,0.101]  active=13
+ 2.85 h  meiser_unaged   tbma       c=4.75  n= 70 fail=  3 FER=0.043 [0.005,0.148]  active=13
+ 2.85 h  song_0d         tbma       c=3.5   n= 70 fail= 11 FER=0.157 [0.064,0.299]  active=13
+ 2.86 h  organick        tbma       c=3.5   n= 70 fail=  8 FER=0.114 [0.038,0.246]  active=13
+ 2.88 h  meiser_unaged   turbo      c=3.5   n= 70 fail=  7 FER=0.100 [0.030,0.227]  active=13
+ 2.90 h  cnr             turbo      c=3.5   n= 70 fail=  4 FER=0.057 [0.010,0.169]  active=13
+ 2.90 h  chandak0        tbma_pil   c=3.5   n= 70 fail=  1 FER=0.014 [0.000,0.101]  active=13
+ 2.90 h  lietard_capped  tbma_pil   c=3.25  n= 70 fail= 10 FER=0.143 [0.055,0.281]  active=13
+ 2.91 h  organick        turbo      c=3     n= 70 fail=  1 FER=0.014 [0.000,0.101]  active=13
+ 2.93 h  chandak0        turbo      c=2.75  n= 70 fail=  2 FER=0.029 [0.001,0.126]  active=13
+ 2.93 h  lietard_capped  turbo      c=2.75  n= 70 fail=  8 FER=0.114 [0.038,0.246]  active=13
+ 2.94 h  cnr             tbma_pil   c=6     n= 80 fail=  2 FER=0.025 [0.001,0.111]  active=13
+ 2.94 h  cnr             tbma_pil   c=5.75  n= 80 fail=  9 FER=0.113 [0.040,0.233]  active=13
+ 2.95 h  antk_f1         tbma_pil   c=5.5   n= 80 fail=  3 FER=0.037 [0.004,0.131]  active=13
+ 2.95 h  meiser_unaged   tbma       c=5     n= 80 fail=  2 FER=0.025 [0.001,0.111]  active=13
+ 2.96 h  meiser_unaged   tbma       c=4.75  n= 80 fail=  6 FER=0.075 [0.020,0.184]  active=13
+ 2.97 h  song_0d         tbma       c=3.5   n= 80 fail= 13 FER=0.163 [0.073,0.294]  active=13
+ 2.97 h  organick        tbma       c=3.5   n= 80 fail=  9 FER=0.113 [0.040,0.233]  active=13
+ 2.99 h  meiser_unaged   turbo      c=3.5   n= 80 fail=  8 FER=0.100 [0.033,0.217]  active=13
+ 3.01 h  cnr             turbo      c=3.5   n= 80 fail=  4 FER=0.050 [0.009,0.149]  active=13
+ 3.01 h  chandak0        tbma_pil   c=3.5   n= 80 fail=  1 FER=0.013 [0.000,0.089]  active=13
+ 3.01 h  lietard_capped  tbma_pil   c=3.25  n= 80 fail= 11 FER=0.138 [0.056,0.264]  active=12
+ 3.03 h  organick        turbo      c=3     n= 80 fail=  2 FER=0.025 [0.001,0.111]  active=12
+ 3.04 h  chandak0        turbo      c=2.75  n= 80 fail=  2 FER=0.025 [0.001,0.111]  active=12
+ 3.04 h  lietard_capped  turbo      c=2.75  n= 80 fail=  9 FER=0.113 [0.040,0.233]  active=12
+ 3.05 h  cnr             tbma_pil   c=6     n= 90 fail=  2 FER=0.022 [0.001,0.099]  active=12
+ 3.05 h  cnr             tbma_pil   c=5.75  n= 90 fail= 10 FER=0.111 [0.043,0.223]  active=11
+ 3.06 h  antk_f1         tbma_pil   c=5.5   n= 90 fail=  3 FER=0.033 [0.004,0.117]  active=11
+ 3.06 h  meiser_unaged   tbma       c=5     n= 90 fail=  2 FER=0.022 [0.001,0.099]  active=11
+ 3.07 h  meiser_unaged   tbma       c=4.75  n= 90 fail=  7 FER=0.078 [0.023,0.180]  active=10
+ 3.08 h  song_0d         tbma       c=3.5   n= 90 fail= 17 FER=0.189 [0.096,0.316]  active=10
+ 3.08 h  organick        tbma       c=3.5   n= 90 fail=  9 FER=0.100 [0.036,0.209]  active=10
+ 3.10 h  meiser_unaged   turbo      c=3.5   n= 90 fail=  9 FER=0.100 [0.036,0.209]  active=10
+ 3.12 h  cnr             turbo      c=3.5   n= 90 fail=  4 FER=0.044 [0.008,0.133]  active=10
+ 3.12 h  lietard_capped  tbma_pil   c=3.25  n= 90 fail= 15 FER=0.167 [0.080,0.290]  active=10
+ 3.13 h  organick        turbo      c=3     n= 90 fail=  2 FER=0.022 [0.001,0.099]  active=10
+ 3.14 h  chandak0        turbo      c=2.75  n= 90 fail=  2 FER=0.022 [0.001,0.099]  active=9
+ 3.15 h  lietard_capped  turbo      c=2.75  n= 90 fail=  9 FER=0.100 [0.036,0.209]  active=8
+ 3.15 h  cnr             tbma_pil   c=5.75  n=100 fail= 10 FER=0.100 [0.038,0.202]  active=8
+ 3.16 h  antk_f1         tbma_pil   c=5.5   n=100 fail=  3 FER=0.030 [0.003,0.105]  active=8
+ 3.16 h  meiser_unaged   tbma       c=4.75  n=100 fail=  7 FER=0.070 [0.021,0.163]  active=8
+ 3.17 h  song_0d         tbma       c=3.5   n=100 fail= 19 FER=0.190 [0.101,0.310]  active=8
+ 3.17 h  organick        tbma       c=3.5   n=100 fail= 10 FER=0.100 [0.038,0.202]  active=7
+ 3.19 h  meiser_unaged   turbo      c=3.5   n=100 fail=  9 FER=0.090 [0.032,0.189]  active=7
+ 3.21 h  cnr             turbo      c=3.5   n=100 fail=  4 FER=0.040 [0.007,0.121]  active=7
+ 3.21 h  lietard_capped  tbma_pil   c=3.25  n=100 fail= 16 FER=0.160 [0.079,0.275]  active=7
+ 3.21 h  lietard_capped  turbo      c=2.75  n=100 fail= 10 FER=0.100 [0.038,0.202]  active=7
+ 3.22 h  cnr             tbma_pil   c=5.75  n=110 fail= 11 FER=0.100 [0.040,0.196]  active=7
+ 3.22 h  antk_f1         tbma_pil   c=5.5   n=110 fail=  5 FER=0.045 [0.010,0.123]  active=7
+ 3.23 h  meiser_unaged   tbma       c=4.75  n=110 fail=  7 FER=0.064 [0.019,0.149]  active=7
+ 3.23 h  organick        tbma       c=3.5   n=110 fail= 12 FER=0.109 [0.046,0.208]  active=7
+ 3.25 h  meiser_unaged   turbo      c=3.5   n=110 fail= 10 FER=0.091 [0.035,0.185]  active=7
+ 3.27 h  cnr             turbo      c=3.5   n=110 fail=  4 FER=0.036 [0.006,0.110]  active=7
+ 3.27 h  lietard_capped  tbma_pil   c=3.25  n=110 fail= 17 FER=0.155 [0.078,0.262]  active=7
+ 3.28 h  lietard_capped  turbo      c=2.75  n=110 fail= 11 FER=0.100 [0.040,0.196]  active=7
+ 3.28 h  cnr             tbma_pil   c=5.75  n=120 fail= 12 FER=0.100 [0.042,0.191]  active=7
+ 3.29 h  antk_f1         tbma_pil   c=5.5   n=120 fail=  5 FER=0.042 [0.009,0.113]  active=7
+ 3.29 h  meiser_unaged   tbma       c=4.75  n=120 fail=  9 FER=0.075 [0.027,0.159]  active=7
+ 3.30 h  organick        tbma       c=3.5   n=120 fail= 12 FER=0.100 [0.042,0.191]  active=7
+ 3.31 h  meiser_unaged   turbo      c=3.5   n=120 fail= 10 FER=0.083 [0.032,0.170]  active=7
+ 3.33 h  cnr             turbo      c=3.5   n=120 fail=  4 FER=0.033 [0.006,0.101]  active=7
+ 3.33 h  lietard_capped  tbma_pil   c=3.25  n=120 fail= 20 FER=0.167 [0.090,0.271]  active=7
+ 3.33 h  lietard_capped  turbo      c=2.75  n=120 fail= 12 FER=0.100 [0.042,0.191]  active=7
+ 3.34 h  cnr             tbma_pil   c=5.75  n=130 fail= 13 FER=0.100 [0.044,0.187]  active=7
+ 3.34 h  antk_f1         tbma_pil   c=5.5   n=130 fail=  5 FER=0.038 [0.008,0.105]  active=7
+ 3.35 h  meiser_unaged   tbma       c=4.75  n=130 fail= 10 FER=0.077 [0.029,0.157]  active=7
+ 3.35 h  organick        tbma       c=3.5   n=130 fail= 13 FER=0.100 [0.044,0.187]  active=7
+ 3.37 h  meiser_unaged   turbo      c=3.5   n=130 fail= 11 FER=0.085 [0.034,0.167]  active=7
+ 3.39 h  cnr             turbo      c=3.5   n=130 fail=  4 FER=0.031 [0.005,0.094]  active=7
+ 3.39 h  lietard_capped  tbma_pil   c=3.25  n=130 fail= 21 FER=0.162 [0.088,0.261]  active=6
+ 3.40 h  lietard_capped  turbo      c=2.75  n=130 fail= 13 FER=0.100 [0.044,0.187]  active=6
+ 3.40 h  cnr             tbma_pil   c=5.75  n=140 fail= 14 FER=0.100 [0.046,0.183]  active=6
+ 3.40 h  antk_f1         tbma_pil   c=5.5   n=140 fail=  5 FER=0.036 [0.008,0.098]  active=6
+ 3.41 h  meiser_unaged   tbma       c=4.75  n=140 fail= 12 FER=0.086 [0.036,0.165]  active=5
+ 3.41 h  organick        tbma       c=3.5   n=140 fail= 14 FER=0.100 [0.046,0.183]  active=5
+ 3.43 h  meiser_unaged   turbo      c=3.5   n=140 fail= 11 FER=0.079 [0.032,0.156]  active=5
+ 3.43 h  lietard_capped  tbma_pil   c=3.25  n=140 fail= 23 FER=0.164 [0.093,0.260]  active=5
+ 3.44 h  lietard_capped  turbo      c=2.75  n=140 fail= 14 FER=0.100 [0.046,0.183]  active=5
+ 3.44 h  cnr             tbma_pil   c=5.75  n=150 fail= 15 FER=0.100 [0.047,0.180]  active=5
+ 3.45 h  meiser_unaged   tbma       c=4.75  n=150 fail= 13 FER=0.087 [0.038,0.163]  active=4
+ 3.46 h  organick        tbma       c=3.5   n=150 fail= 16 FER=0.107 [0.052,0.188]  active=3
+ 3.47 h  meiser_unaged   turbo      c=3.5   n=150 fail= 11 FER=0.073 [0.029,0.146]  active=2
+ 3.47 h  lietard_capped  tbma_pil   c=3.25  n=150 fail= 23 FER=0.153 [0.086,0.243]  active=1
+ 3.48 h  lietard_capped  turbo      c=2.75  n=150 fail= 14 FER=0.093 [0.043,0.171]  active=0
+DONE

@@ -1,0 +1,5 @@
+{"description": "Orbit-reduced Blahut-Arimoto (ba_small.capacity) on the reference channel, independent checks requested by audit A01/A11",
+ "noiseless_n2": {"lower": 4.0, "dual": 4.0, "expected": 4.0},
+ "noiseless_n3": {"lower": 6.0, "dual": 6.0, "expected": 6.0},
+ "deletion_only_n2_d0.5": {"capacity_lower": 1.7018387305, "dual": 1.7018387306, "uniform_input": 1.625, "audit_value": 1.7018387305},
+ "deletion_only_n2_d0.1": {"capacity_lower": 3.4676652886, "dual": 3.4676652887, "uniform_input": 3.465, "audit_value": 3.4676652886}}

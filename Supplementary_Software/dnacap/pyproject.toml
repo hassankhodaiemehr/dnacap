@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dnacap"
+version = "1.0.0"
+description = "Information limits of DNA data storage from sequencing reads: channel fitting, capacity bounds, achievable rates, coverage and cost planning, and soft decoding"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Hassan Khodaiemehr"}, {name = "Malihe Aliasgari"}, {name = "Chen Feng"}]
+dependencies = ["numpy>=1.22", "scipy>=1.8", "edlib>=1.3"]
+
+[project.optional-dependencies]
+baselines = ["pyabpoa>=1.4"]
+dnaformer = ["torch>=2.0", "einops"]
+
+[project.scripts]
+dnacap = "dnacap.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+dnacap = ["_core/*.c", "_core/*.py"]

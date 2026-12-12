@@ -1,0 +1,20 @@
+A paper_const pi,pd,ps 0.0 0.00077 5e-05 ll -0.758 AIR1 1.993 +- 0.0003 thmG 1.9929 UB1 1.9977 t 34
+core/theory_gen.py:111: RuntimeWarning: overflow encountered in divide
+  D = np.sum(np.where(W > 0, W * np.log(np.where(W > 0, W, 1) / np.where(q > 0, q, 1)[None, :]), 0), 1)
+core/theory_gen.py:111: RuntimeWarning: invalid value encountered in multiply
+  D = np.sum(np.where(W > 0, W * np.log(np.where(W > 0, W, 1) / np.where(q > 0, q, 1)[None, :]), 0), 1)
+core/theory_gen.py:116: RuntimeWarning: overflow encountered in divide
+  D = np.sum(np.where(W > 0, W * np.log(np.where(W > 0, W, 1) / np.where(q > 0, q, 1)[None, :]), 0), 1)
+core/theory_gen.py:116: RuntimeWarning: invalid value encountered in multiply
+  D = np.sum(np.where(W > 0, W * np.log(np.where(W > 0, W, 1) / np.where(q > 0, q, 1)[None, :]), 0), 1)
+A geom_pos_full pi,pd,ps 0.0 0.00077 4e-05 ll -0.76 AIR1 1.9929 +- 0.0003 thmG 1.993 UB1 1.9976 t 87
+A k 1 AIR 1.9895 +- 0.0022 cons rates 0.0 0.0008 7e-05 exact 0.928 t 91
+A k 2 AIR 1.9916 +- 0.0014 cons rates 0.0 0.00082 2e-05 exact 0.931 t 94
+A k 3 AIR 1.9998 +- 0.0001 cons rates 0.0 5e-05 0.0 exact 0.997 t 98
+A k 4 AIR 1.9997 +- 0.0002 cons rates 0.0 0.0 0.0 exact 0.997 t 102
+A k 5 AIR 2.0 +- 0.0 cons rates 0.0 0.0 0.0 exact 1.0 t 106
+A k 6 AIR 2.0 +- 0.0 cons rates 0.0 0.0 0.0 exact 1.0 t 110
+A k 8 AIR 2.0 +- 0.0 cons rates 0.0 0.0 0.0 exact 1.0 t 114
+A k 10 AIR 2.0 +- 0.0 cons rates 0.0 0.0 0.0 exact 1.0 t 117
+A k 12 AIR 2.0 +- 0.0 cons rates 0.0 0.0 0.0 exact 1.0 t 121
+DONE A 121

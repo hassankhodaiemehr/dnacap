@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+*.py[cod]
+*.so
+build/
+dist/
+dt4dds_validation/runs/

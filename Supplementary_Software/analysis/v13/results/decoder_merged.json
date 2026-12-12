@@ -1,0 +1,861 @@
+{
+ "song_0d": {
+  "turbo": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "turbo",
+    "thr": 3.5,
+    "reached": true,
+    "maxcov": 5.5
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "turbo",
+     "thr": 3.5,
+     "reached": true,
+     "maxcov": 5.5
+    }
+   ]
+  },
+  "tbma": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "tbma",
+    "thr": 3.75,
+    "reached": true,
+    "maxcov": 6.0
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "tbma",
+     "thr": 3.75,
+     "reached": true,
+     "maxcov": 6.0
+    },
+    {
+     "setting": "no dedup",
+     "run": "v13b",
+     "method": "tbma",
+     "thr": 3.75,
+     "reached": true,
+     "maxcov": 5.0
+    }
+   ]
+  },
+  "abpoa": {
+   "best": {
+    "setting": "no dedup",
+    "run": "v13b",
+    "method": "abpoa",
+    "thr": 4.0,
+    "reached": true,
+    "maxcov": 5.0
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "abpoa",
+     "thr": 6.0,
+     "reached": true,
+     "maxcov": 6.0
+    },
+    {
+     "setting": "no dedup",
+     "run": "v13b",
+     "method": "abpoa",
+     "thr": 4.0,
+     "reached": true,
+     "maxcov": 5.0
+    }
+   ]
+  },
+  "iterative": {
+   "best": {
+    "setting": "no dedup",
+    "run": "v13b",
+    "method": "iterative",
+    "thr": 4.0,
+    "reached": true,
+    "maxcov": 5.0
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "iterative",
+     "thr": 5.5,
+     "reached": true,
+     "maxcov": 6.0
+    },
+    {
+     "setting": "no dedup",
+     "run": "v13b",
+     "method": "iterative",
+     "thr": 4.0,
+     "reached": true,
+     "maxcov": 5.0
+    }
+   ]
+  },
+  "_summary": {
+   "ours": 3.5,
+   "best_other": 3.75,
+   "saving": 0.06666666666666667
+  }
+ },
+ "dnaf_illu": {
+  "turbo": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "turbo",
+    "thr": 3.0,
+    "reached": true,
+    "maxcov": 5.0
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "turbo",
+     "thr": 3.0,
+     "reached": true,
+     "maxcov": 5.0
+    }
+   ]
+  },
+  "tbma": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "tbma",
+    "thr": 3.0,
+    "reached": true,
+    "maxcov": 5.0
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "tbma",
+     "thr": 3.0,
+     "reached": true,
+     "maxcov": 5.0
+    },
+    {
+     "setting": "no dedup",
+     "run": "v13b",
+     "method": "tbma",
+     "thr": 3.0,
+     "reached": true,
+     "maxcov": 4.0
+    }
+   ]
+  },
+  "abpoa": {
+   "best": {
+    "setting": "no dedup",
+    "run": "v13b",
+    "method": "abpoa",
+    "thr": 3.25,
+    "reached": true,
+    "maxcov": 4.5
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "abpoa",
+     "thr": 3.5,
+     "reached": true,
+     "maxcov": 5.5
+    },
+    {
+     "setting": "no dedup",
+     "run": "v13b",
+     "method": "abpoa",
+     "thr": 3.25,
+     "reached": true,
+     "maxcov": 4.5
+    }
+   ]
+  },
+  "iterative": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "iterative",
+    "thr": 3.25,
+    "reached": true,
+    "maxcov": 5.5
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "iterative",
+     "thr": 3.25,
+     "reached": true,
+     "maxcov": 5.5
+    },
+    {
+     "setting": "no dedup",
+     "run": "v13b",
+     "method": "iterative",
+     "thr": 3.25,
+     "reached": true,
+     "maxcov": 4.5
+    }
+   ]
+  },
+  "dnaformer": {
+   "best": {
+    "setting": "no dedup",
+    "run": "v12",
+    "method": "dnaformer",
+    "thr": 4.5,
+    "reached": true,
+    "maxcov": 6.0
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "dnaformer",
+     "thr": null,
+     "reached": false,
+     "maxcov": 6.5
+    },
+    {
+     "setting": "no dedup",
+     "run": "v12",
+     "method": "dnaformer",
+     "thr": 4.5,
+     "reached": true,
+     "maxcov": 6.0
+    }
+   ]
+  },
+  "_summary": {
+   "ours": 3.0,
+   "best_other": 3.0,
+   "saving": 0.0
+  }
+ },
+ "organick": {
+  "turbo": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "turbo",
+    "thr": 3.0,
+    "reached": true,
+    "maxcov": 5.0
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "turbo",
+     "thr": 3.0,
+     "reached": true,
+     "maxcov": 5.0
+    }
+   ]
+  },
+  "tbma": {
+   "best": {
+    "setting": "no dedup",
+    "run": "v13b",
+    "method": "tbma",
+    "thr": 3.5,
+    "reached": true,
+    "maxcov": 4.5
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "tbma",
+     "thr": 4.0,
+     "reached": true,
+     "maxcov": 5.5
+    },
+    {
+     "setting": "no dedup",
+     "run": "v13b",
+     "method": "tbma",
+     "thr": 3.5,
+     "reached": true,
+     "maxcov": 4.5
+    }
+   ]
+  },
+  "abpoa": {
+   "best": {
+    "setting": "no dedup",
+    "run": "v13b",
+    "method": "abpoa",
+    "thr": 4.0,
+    "reached": true,
+    "maxcov": 5.0
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "abpoa",
+     "thr": 5.5,
+     "reached": true,
+     "maxcov": 6.0
+    },
+    {
+     "setting": "no dedup",
+     "run": "v13b",
+     "method": "abpoa",
+     "thr": 4.0,
+     "reached": true,
+     "maxcov": 5.0
+    }
+   ]
+  },
+  "_summary": {
+   "ours": 3.0,
+   "best_other": 3.5,
+   "saving": 0.14285714285714285
+  }
+ },
+ "meiser_unaged": {
+  "turbo": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "turbo",
+    "thr": 3.5,
+    "reached": true,
+    "maxcov": 5.5
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "turbo",
+     "thr": 3.5,
+     "reached": true,
+     "maxcov": 5.5
+    }
+   ]
+  },
+  "tbma": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "tbma",
+    "thr": 4.75,
+    "reached": true,
+    "maxcov": 7.0
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "tbma",
+     "thr": 4.75,
+     "reached": true,
+     "maxcov": 7.0
+    },
+    {
+     "setting": "no dedup",
+     "run": "v13b",
+     "method": "tbma",
+     "thr": 4.75,
+     "reached": true,
+     "maxcov": 6.0
+    }
+   ]
+  },
+  "abpoa": {
+   "best": {
+    "setting": "no dedup",
+    "run": "v13b",
+    "method": "abpoa",
+    "thr": 5.0,
+    "reached": true,
+    "maxcov": 6.0
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "abpoa",
+     "thr": 5.5,
+     "reached": true,
+     "maxcov": 7.0
+    },
+    {
+     "setting": "no dedup",
+     "run": "v13b",
+     "method": "abpoa",
+     "thr": 5.0,
+     "reached": true,
+     "maxcov": 6.0
+    }
+   ]
+  },
+  "_summary": {
+   "ours": 3.5,
+   "best_other": 4.75,
+   "saving": 0.2631578947368421
+  }
+ },
+ "dnaf_nano": {
+  "turbo": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "turbo",
+    "thr": 2.5,
+    "reached": true,
+    "maxcov": 4.5
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "turbo",
+     "thr": 2.5,
+     "reached": true,
+     "maxcov": 4.5
+    }
+   ]
+  },
+  "tbma": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "tbma_pil",
+    "thr": 3.0,
+    "reached": true,
+    "maxcov": 5.0
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "tbma_pil",
+     "thr": 3.0,
+     "reached": true,
+     "maxcov": 5.0
+    },
+    {
+     "setting": "no dedup",
+     "run": "v13b",
+     "method": "tbma_pil",
+     "thr": 3.0,
+     "reached": true,
+     "maxcov": 4.0
+    }
+   ]
+  },
+  "abpoa": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "abpoa_pil",
+    "thr": 4.25,
+    "reached": true,
+    "maxcov": 6.5
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "abpoa_pil",
+     "thr": 4.25,
+     "reached": true,
+     "maxcov": 6.5
+    },
+    {
+     "setting": "no dedup",
+     "run": "v12",
+     "method": "abpoa_pil",
+     "thr": 4.5,
+     "reached": true,
+     "maxcov": 6.0
+    }
+   ]
+  },
+  "dnaformer": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "dnaformer",
+    "thr": 4.5,
+    "reached": true,
+    "maxcov": 6.5
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "dnaformer",
+     "thr": 4.5,
+     "reached": true,
+     "maxcov": 6.5
+    },
+    {
+     "setting": "no dedup",
+     "run": "v12",
+     "method": "dnaformer",
+     "thr": 4.5,
+     "reached": true,
+     "maxcov": 6.5
+    }
+   ]
+  },
+  "_summary": {
+   "ours": 2.5,
+   "best_other": 3.0,
+   "saving": 0.16666666666666666
+  }
+ },
+ "cnr": {
+  "turbo": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "turbo",
+    "thr": 3.5,
+    "reached": true,
+    "maxcov": 5.5
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "turbo",
+     "thr": 3.5,
+     "reached": true,
+     "maxcov": 5.5
+    }
+   ]
+  },
+  "tbma": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "tbma_pil",
+    "thr": 6.0,
+    "reached": true,
+    "maxcov": 8.0
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "tbma_pil",
+     "thr": 6.0,
+     "reached": true,
+     "maxcov": 8.0
+    },
+    {
+     "setting": "no dedup",
+     "run": "v13b",
+     "method": "tbma_pil",
+     "thr": 6.0,
+     "reached": true,
+     "maxcov": 7.0
+    }
+   ]
+  },
+  "abpoa": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "abpoa_pil",
+    "thr": 10.0,
+    "reached": true,
+    "maxcov": 14.0
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "abpoa_pil",
+     "thr": 10.0,
+     "reached": true,
+     "maxcov": 14.0
+    },
+    {
+     "setting": "no dedup",
+     "run": "v12",
+     "method": "abpoa_pil",
+     "thr": 10.0,
+     "reached": true,
+     "maxcov": 14.0
+    }
+   ]
+  },
+  "_summary": {
+   "ours": 3.5,
+   "best_other": 6.0,
+   "saving": 0.4166666666666667
+  }
+ },
+ "chandak0": {
+  "turbo": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "turbo",
+    "thr": 2.75,
+    "reached": true,
+    "maxcov": 5.0
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "turbo",
+     "thr": 2.75,
+     "reached": true,
+     "maxcov": 5.0
+    }
+   ]
+  },
+  "tbma": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "tbma_pil",
+    "thr": 3.25,
+    "reached": true,
+    "maxcov": 5.5
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "tbma_pil",
+     "thr": 3.25,
+     "reached": true,
+     "maxcov": 5.5
+    },
+    {
+     "setting": "no dedup",
+     "run": "v13b",
+     "method": "tbma_pil",
+     "thr": 3.25,
+     "reached": true,
+     "maxcov": 4.5
+    }
+   ]
+  },
+  "abpoa": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "abpoa_pil",
+    "thr": 8.0,
+    "reached": true,
+    "maxcov": 11.2
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "abpoa_pil",
+     "thr": 8.0,
+     "reached": true,
+     "maxcov": 11.2
+    },
+    {
+     "setting": "no dedup",
+     "run": "v12",
+     "method": "abpoa_pil",
+     "thr": 8.0,
+     "reached": true,
+     "maxcov": 11.2
+    }
+   ]
+  },
+  "_summary": {
+   "ours": 2.75,
+   "best_other": 3.25,
+   "saving": 0.15384615384615385
+  }
+ },
+ "antk_f1": {
+  "turbo": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "turbo",
+    "thr": 3.5,
+    "reached": true,
+    "maxcov": 5.5
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "turbo",
+     "thr": 3.5,
+     "reached": true,
+     "maxcov": 5.5
+    }
+   ]
+  },
+  "tbma": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "tbma_pil",
+    "thr": 4.5,
+    "reached": true,
+    "maxcov": 6.5
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "tbma_pil",
+     "thr": 4.5,
+     "reached": true,
+     "maxcov": 6.5
+    },
+    {
+     "setting": "no dedup",
+     "run": "v13b",
+     "method": "tbma_pil",
+     "thr": 4.5,
+     "reached": true,
+     "maxcov": 5.5
+    }
+   ]
+  },
+  "abpoa": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "abpoa_pil",
+    "thr": 9.0,
+    "reached": true,
+    "maxcov": 12.6
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "abpoa_pil",
+     "thr": 9.0,
+     "reached": true,
+     "maxcov": 12.6
+    },
+    {
+     "setting": "no dedup",
+     "run": "v12",
+     "method": "abpoa_pil",
+     "thr": 9.0,
+     "reached": true,
+     "maxcov": 13.0
+    }
+   ]
+  },
+  "iterative": {
+   "best": {
+    "setting": "no dedup",
+    "run": "v12",
+    "method": "iterative",
+    "thr": 11.0,
+    "reached": true,
+    "maxcov": 13.0
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "iterative",
+     "thr": 12.1,
+     "reached": true,
+     "maxcov": 12.1
+    },
+    {
+     "setting": "no dedup",
+     "run": "v12",
+     "method": "iterative",
+     "thr": 11.0,
+     "reached": true,
+     "maxcov": 13.0
+    }
+   ]
+  },
+  "_summary": {
+   "ours": 3.5,
+   "best_other": 4.5,
+   "saving": 0.2222222222222222
+  }
+ },
+ "lietard_capped": {
+  "turbo": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "turbo",
+    "thr": 2.75,
+    "reached": true,
+    "maxcov": 3.5
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "turbo",
+     "thr": 2.75,
+     "reached": true,
+     "maxcov": 3.5
+    }
+   ]
+  },
+  "tbma": {
+   "best": {
+    "setting": "dedup",
+    "run": "v13",
+    "method": "tbma_pil",
+    "thr": 3.25,
+    "reached": true,
+    "maxcov": 3.5
+   },
+   "all": [
+    {
+     "setting": "dedup",
+     "run": "v13",
+     "method": "tbma_pil",
+     "thr": 3.25,
+     "reached": true,
+     "maxcov": 3.5
+    },
+    {
+     "setting": "no dedup",
+     "run": "v13b",
+     "method": "tbma_pil",
+     "thr": 3.25,
+     "reached": true,
+     "maxcov": 3.75
+    }
+   ]
+  },
+  "_summary": {
+   "ours": 2.75,
+   "best_other": 3.25,
+   "saving": 0.15384615384615385
+  }
+ }
+}
